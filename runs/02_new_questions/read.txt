@@ -1,0 +1,29 @@
+== I2, recall label: pairs 147
+   PROBE 0.826 [0.781, 0.869] | 1-P(E) 0.595 | top share 0.613 | refit odds 0.589 | popularity+relation 0.451 | trained reader 0.668 | reader refit here 0.660 | judge hide 0.689 | judge easy 0.668 | (re-ask) 0.677
+   over best odds (top share): +0.214 [+0.149, +0.278] -> pass
+   over best text (judge hide): +0.137 [+0.081, +0.195] -> pass
+== I2, both labels agree: pairs 92
+   PROBE 0.914 [0.872, 0.950] | 1-P(E) 0.751 | top share 0.756 | refit odds 0.765 | popularity+relation 0.451 | trained reader 0.689 | reader refit here 0.651 | judge hide 0.713 | judge easy 0.703 | (re-ask) 0.804
+   over best odds (refit odds): +0.148 [+0.077, +0.220] -> pass
+   over best text (judge hide): +0.200 [+0.134, +0.266] -> pass
+   I2: PASS
+== I3, recall label: pairs 319
+   PROBE 0.859 [0.830, 0.886] | 1-P(E) 0.631 | top share 0.711 | refit odds 0.652 | popularity+relation 0.488 | trained reader 0.686 | reader refit here 0.738 | judge hide 0.708 | judge easy 0.689 | (re-ask) 0.717
+   over best odds (top share): +0.148 [+0.112, +0.186] -> pass
+   over best text (reader refit here): +0.121 [+0.085, +0.154] -> pass
+== I3, both labels agree: pairs 148
+   PROBE 0.943 [0.918, 0.965] | 1-P(E) 0.746 | top share 0.857 | refit odds 0.788 | popularity+relation 0.491 | trained reader 0.721 | reader refit here 0.726 | judge hide 0.738 | judge easy 0.714 | (re-ask) 0.872
+   over best odds (top share): +0.086 [+0.047, +0.123] -> pass
+   over best text (judge hide): +0.205 [+0.155, +0.254] -> pass
+   I3: PASS
+== N1, recall label: pairs 139
+   PROBE 0.832 [0.787, 0.874] | 1-P(E) 0.627 | top share 0.692 | refit odds 0.648 | popularity+relation 0.458 | trained reader 0.679 | reader refit here 0.662 | judge hide 0.670 | judge easy 0.665 | (re-ask) 0.702
+   over best odds (top share): +0.139 [+0.081, +0.198] -> pass
+   over best text (trained reader): +0.152 [+0.104, +0.198] -> pass
+== N1, both labels agree: pairs 96
+   PROBE 0.899 [0.857, 0.935] | 1-P(E) 0.726 | top share 0.807 | refit odds 0.760 | popularity+relation 0.455 | trained reader 0.691 | reader refit here 0.676 | judge hide 0.697 | judge easy 0.682 | (re-ask) 0.813
+   over best odds (top share): +0.093 [+0.036, +0.150] -> pass
+   over best text (judge hide): +0.202 [+0.138, +0.266] -> pass
+   N1: PASS
+HEADLINE: CONFIRMED {'I2': True, 'I3': True, 'N1': True}
+BELIEF-GAP: GO
