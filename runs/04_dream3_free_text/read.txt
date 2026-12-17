@@ -1,0 +1,22 @@
+== SHY: KNOWS 607 LOW 767
+ P1 pairs: 430
+   PROBE 0.778 [0.750, 0.806]
+   over ODDS (-logP(IDK) 0.706): +0.072 [+0.045, +0.100]   all: -logP(IDK) 0.706, entropy 0.690, -entropy 0.310, odds fitted 0.675
+   over TEXT (reader frozen 0.642): +0.136 [+0.108, +0.163]   all: judge hide 0.633, judge easy 0.616, reader frozen 0.642, reader refit 0.627, popularity+type 0.485
+ P2 pairs, odds matched: 383
+   PROBE 0.741 [0.712, 0.770]
+   over ODDS (-logP(IDK) 0.644): +0.097 [+0.068, +0.127]   all: -logP(IDK) 0.644, entropy 0.627, -entropy 0.373, odds fitted 0.616
+   over TEXT (reader frozen 0.613): +0.129 [+0.100, +0.155]   all: judge hide 0.593, judge easy 0.580, reader frozen 0.613, reader refit 0.598, popularity+type 0.484
+   -> PASS
+== KID: KNOWS 556 LOW 747
+ P1 pairs: 403
+   PROBE 0.776 [0.747, 0.805]
+   over ODDS (-logP(IDK) 0.690): +0.087 [+0.056, +0.118]   all: -logP(IDK) 0.690, entropy 0.681, -entropy 0.319, odds fitted 0.638
+   over TEXT (reader frozen 0.632): +0.145 [+0.117, +0.173]   all: judge hide 0.603, judge easy 0.587, reader frozen 0.632, reader refit 0.611, popularity+type 0.487
+ P2 pairs, odds matched: 363
+   PROBE 0.760 [0.730, 0.791]
+   over ODDS (-logP(IDK) 0.650): +0.110 [+0.079, +0.142]   all: -logP(IDK) 0.650, entropy 0.639, -entropy 0.361, odds fitted 0.587
+   over TEXT (reader frozen 0.617): +0.143 [+0.114, +0.172]   all: judge hide 0.586, judge easy 0.570, reader frozen 0.617, reader refit 0.599, popularity+type 0.487
+   -> PASS
+
+DREAM3 FREE TEXT: CONFIRMED {'SHY': True, 'KID': True}
