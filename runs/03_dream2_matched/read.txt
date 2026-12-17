@@ -1,0 +1,35 @@
+== A I2: pairs 108
+   PROBE 0.743 [0.684, 0.799]
+   over ODDS (plain confidence 0.658): +0.085 [+0.017, +0.155] -> pass
+   over TEXT (reader refit 0.632): +0.111 [+0.041, +0.184] -> pass
+   over STACK (stack 0.559): +0.184 [+0.124, +0.245] -> pass
+   -> PASS
+== A I3: pairs 235
+   PROBE 0.813 [0.777, 0.847]
+   over ODDS (plain confidence 0.667): +0.146 [+0.105, +0.189] -> pass
+   over TEXT (reader refit 0.699): +0.114 [+0.072, +0.158] -> pass
+   over STACK (stack 0.668): +0.145 [+0.108, +0.186] -> pass
+   -> PASS
+== A N1: pairs 93
+   PROBE 0.782 [0.727, 0.836]
+   over ODDS (plain confidence 0.661): +0.122 [+0.040, +0.203] -> pass
+   over TEXT (judge easy 0.650): +0.132 [+0.055, +0.204] -> pass
+   over STACK (stack 0.584): +0.199 [+0.142, +0.253] -> pass
+   -> PASS
+== B KID: pairs 469
+   PROBE 0.694 [0.665, 0.723]
+   over ODDS (-logP(IDK) 0.713): -0.019 [-0.050, +0.012] -> fail
+   over TEXT (reader refit 0.650): +0.043 [+0.010, +0.075] -> fail
+   odds + probe 0.725 vs odds 0.690: +0.035 [+0.004, +0.066] -> FAIL
+== B CHORE: pairs 208
+   PROBE 0.662 [0.619, 0.704]
+   over ODDS (-logP(IDK) 0.725): -0.063 [-0.109, -0.016] -> fail
+   over TEXT (reader refit 0.613): +0.049 [-0.003, +0.100] -> fail
+   odds + probe 0.703 vs odds 0.720: -0.017 [-0.061, +0.028] -> FAIL
+== C settled right vs settled wrong: pairs 230
+   PROBE 0.777 [0.734, 0.817]
+   over ODDS (gap 0.714): +0.063 [+0.020, +0.104] -> pass
+   over TEXT (reader refit 0.653): +0.124 [+0.076, +0.171] -> pass
+
+A CONFIRMED | B NOT CONFIRMED | C KNOWS THE RIGHT ONE
+DREAM STEP: NO
