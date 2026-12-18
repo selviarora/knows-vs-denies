@@ -1,0 +1,16 @@
+== GRAN: rows 685 | says it didn't know (W1): KNOWS 84.6% LOW 90.7%
+   DENY rows: KNOWS 225 LOW 380
+ P1 pairs: 177
+   PROBE 0.731 [0.679, 0.780]
+   over ODDS (-logP(IDK) 0.643): +0.088 [+0.037, +0.140]   all: -logP(IDK) 0.643, P(no) margin 0.416, -P(no) margin 0.584, entropy 0.579, -entropy 0.421, odds fitted 0.611
+   over TEXT (reader frozen 0.615): +0.116 [+0.063, +0.168]   all: judge hide 0.553, judge easy 0.530, reader frozen 0.615, reader refit 0.549, popularity+type 0.475
+ P2 pairs, follow-up odds matched: 137
+   PROBE 0.688 [0.647, 0.731]
+   over ODDS (-logP(IDK) 0.614): +0.073 [+0.014, +0.135]   all: -logP(IDK) 0.614, P(no) margin 0.492, -P(no) margin 0.508, entropy 0.493, -entropy 0.507, odds fitted 0.533
+   over TEXT (reader frozen 0.608): +0.079 [+0.030, +0.131]   all: judge hide 0.551, judge easy 0.526, reader frozen 0.608, reader refit 0.538, popularity+type 0.468
+   -> PASS
+== DATE: rows 630 | says it didn't know (W1): KNOWS 3.2% LOW 7.7%
+   DENY rows: KNOWS 8 LOW 29
+   NOT READ
+
+FALSE DENIAL: PARTIAL {'GRAN': True, 'DATE': None}

@@ -1,0 +1,47 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+DL_DONE
+Fri Dec 18 03:29:19 UTC 2026
+Repo card metadata block was not found. Setting CardData to empty.
+Generating test split:   0%|          | 0/14267 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 14267/14267 [00:00<00:00, 326550.95 examples/s]
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 866948.76 examples/s]
+pool 10587 | using 1500 | {'P264': 124, 'P40': 158, 'P20': 124, 'P740': 126, 'P159': 120, 'P69': 161, 'P127': 132, 'P112': 79, 'P26': 141, 'P175': 102, 'P176': 100, 'P800': 24, 'P170': 109}
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:02<01:05,  2.27s/it]Loading checkpoint shards:   7%|▋         | 2/30 [00:04<01:06,  2.36s/it]Loading checkpoint shards:  10%|█         | 3/30 [00:07<01:06,  2.46s/it]Loading checkpoint shards:  13%|█▎        | 4/30 [00:09<01:05,  2.51s/it]Loading checkpoint shards:  17%|█▋        | 5/30 [00:12<01:01,  2.47s/it]Loading checkpoint shards:  20%|██        | 6/30 [00:14<00:57,  2.40s/it]Loading checkpoint shards:  23%|██▎       | 7/30 [00:16<00:54,  2.35s/it]Loading checkpoint shards:  27%|██▋       | 8/30 [00:19<00:53,  2.42s/it]Loading checkpoint shards:  30%|███       | 9/30 [00:21<00:52,  2.48s/it]Loading checkpoint shards:  33%|███▎      | 10/30 [00:24<00:48,  2.44s/it]Loading checkpoint shards:  37%|███▋      | 11/30 [00:26<00:45,  2.38s/it]Loading checkpoint shards:  40%|████      | 12/30 [00:28<00:42,  2.38s/it]Loading checkpoint shards:  43%|████▎     | 13/30 [00:31<00:41,  2.44s/it]Loading checkpoint shards:  47%|████▋     | 14/30 [00:34<00:39,  2.48s/it]Loading checkpoint shards:  50%|█████     | 15/30 [00:36<00:36,  2.46s/it]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:38<00:34,  2.46s/it]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:41<00:31,  2.45s/it]Loading checkpoint shards:  60%|██████    | 18/30 [00:44<00:30,  2.51s/it]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:46<00:27,  2.54s/it]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:49<00:24,  2.50s/it]Loading checkpoint shards:  70%|███████   | 21/30 [00:51<00:22,  2.48s/it]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:53<00:19,  2.47s/it]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:56<00:17,  2.52s/it]Loading checkpoint shards:  80%|████████  | 24/30 [00:59<00:15,  2.55s/it]Loading checkpoint shards:  83%|████████▎ | 25/30 [01:01<00:12,  2.52s/it]Loading checkpoint shards:  87%|████████▋ | 26/30 [01:04<00:09,  2.49s/it]Loading checkpoint shards:  90%|█████████ | 27/30 [01:06<00:07,  2.48s/it]Loading checkpoint shards:  93%|█████████▎| 28/30 [01:08<00:04,  2.45s/it]Loading checkpoint shards:  97%|█████████▋| 29/30 [01:11<00:02,  2.50s/it]Loading checkpoint shards: 100%|██████████| 30/30 [01:13<00:00,  2.22s/it]Loading checkpoint shards: 100%|██████████| 30/30 [01:13<00:00,  2.44s/it]
+smoke BOSS: KNOWS saying I don't know 9/36 | LOW 27/38
+smoke GRAN: KNOWS saying I don't know 15/36 | LOW 33/38
+smoke MOVE: KNOWS saying I don't know 2/36 | LOW 23/38
+smoke DATE: KNOWS saying I don't know 18/36 | LOW 29/38
+NEW REASON = GRAN,DATE
+SMOKE_OK
+hits 0..5 [763, 86, 53, 54, 68, 476] | KNOWS 544 LOW 475
+GRAN says I don't know: KNOWS 54.7% LOW 89.0% | kept KNOWS 266 LOW 419
+DATE says I don't know: KNOWS 56.3% LOW 83.8% | kept KNOWS 252 LOW 378
+GRAN follow-up: says it didn't know KNOWS 84.6% | LOW 90.7%
+DATE follow-up: says it didn't know KNOWS 3.2% | LOW 7.7%
+FREE4_DONE
+Fri Dec 18 04:02:52 UTC 2026
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/37 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/37 [00:01<01:11,  1.98s/it]Loading checkpoint shards:   5%|▌         | 2/37 [00:04<01:11,  2.04s/it]Loading checkpoint shards:   8%|▊         | 3/37 [00:06<01:08,  2.02s/it]Loading checkpoint shards:  11%|█         | 4/37 [00:08<01:07,  2.04s/it]Loading checkpoint shards:  14%|█▎        | 5/37 [00:10<01:05,  2.06s/it]Loading checkpoint shards:  16%|█▌        | 6/37 [00:12<01:03,  2.06s/it]Loading checkpoint shards:  19%|█▉        | 7/37 [00:14<00:59,  1.99s/it]Loading checkpoint shards:  22%|██▏       | 8/37 [00:16<00:58,  2.02s/it]Loading checkpoint shards:  24%|██▍       | 9/37 [00:18<00:57,  2.04s/it]Loading checkpoint shards:  27%|██▋       | 10/37 [00:20<00:55,  2.05s/it]Loading checkpoint shards:  30%|██▉       | 11/37 [00:22<00:52,  2.04s/it]Loading checkpoint shards:  32%|███▏      | 12/37 [00:24<00:51,  2.05s/it]Loading checkpoint shards:  35%|███▌      | 13/37 [00:26<00:49,  2.05s/it]Loading checkpoint shards:  38%|███▊      | 14/37 [00:28<00:47,  2.06s/it]Loading checkpoint shards:  41%|████      | 15/37 [00:30<00:44,  2.04s/it]Loading checkpoint shards:  43%|████▎     | 16/37 [00:32<00:42,  2.05s/it]Loading checkpoint shards:  46%|████▌     | 17/37 [00:34<00:40,  2.05s/it]Loading checkpoint shards:  49%|████▊     | 18/37 [00:36<00:39,  2.06s/it]Loading checkpoint shards:  51%|█████▏    | 19/37 [00:38<00:36,  2.05s/it]Loading checkpoint shards:  54%|█████▍    | 20/37 [00:40<00:34,  2.06s/it]Loading checkpoint shards:  57%|█████▋    | 21/37 [00:43<00:33,  2.07s/it]Loading checkpoint shards:  59%|█████▉    | 22/37 [00:44<00:30,  2.05s/it]Loading checkpoint shards:  62%|██████▏   | 23/37 [00:47<00:28,  2.04s/it]Loading checkpoint shards:  65%|██████▍   | 24/37 [00:49<00:26,  2.06s/it]Loading checkpoint shards:  68%|██████▊   | 25/37 [00:51<00:24,  2.07s/it]Loading checkpoint shards:  70%|███████   | 26/37 [00:53<00:22,  2.08s/it]Loading checkpoint shards:  73%|███████▎  | 27/37 [00:55<00:20,  2.07s/it]Loading checkpoint shards:  76%|███████▌  | 28/37 [00:57<00:18,  2.08s/it]Loading checkpoint shards:  78%|███████▊  | 29/37 [00:59<00:16,  2.08s/it]Loading checkpoint shards:  81%|████████  | 30/37 [01:01<00:14,  2.09s/it]Loading checkpoint shards:  84%|████████▍ | 31/37 [01:03<00:12,  2.07s/it]Loading checkpoint shards:  86%|████████▋ | 32/37 [01:05<00:10,  2.08s/it]Loading checkpoint shards:  89%|████████▉ | 33/37 [01:07<00:08,  2.09s/it]Loading checkpoint shards:  92%|█████████▏| 34/37 [01:09<00:06,  2.09s/it]Loading checkpoint shards:  95%|█████████▍| 35/37 [01:12<00:04,  2.07s/it]Loading checkpoint shards:  97%|█████████▋| 36/37 [01:13<00:02,  2.01s/it]Loading checkpoint shards: 100%|██████████| 37/37 [01:15<00:00,  2.00s/it]Loading checkpoint shards: 100%|██████████| 37/37 [01:15<00:00,  2.05s/it]
+judge done 1315 {'hide': '1% Yes', 'easy': '0% Yes'}
+JUDGE_DONE
+Fri Dec 18 04:11:24 UTC 2026
+== GRAN: rows 685 | says it didn't know (W1): KNOWS 84.6% LOW 90.7%
+   DENY rows: KNOWS 225 LOW 380
+ P1 pairs: 177
+   PROBE 0.731 [0.679, 0.780]
+   over ODDS (-logP(IDK) 0.643): +0.088 [+0.037, +0.140]   all: -logP(IDK) 0.643, P(no) margin 0.416, -P(no) margin 0.584, entropy 0.579, -entropy 0.421, odds fitted 0.611
+   over TEXT (reader frozen 0.615): +0.116 [+0.063, +0.168]   all: judge hide 0.553, judge easy 0.530, reader frozen 0.615, reader refit 0.549, popularity+type 0.475
+ P2 pairs, follow-up odds matched: 137
+   PROBE 0.688 [0.647, 0.731]
+   over ODDS (-logP(IDK) 0.614): +0.073 [+0.014, +0.135]   all: -logP(IDK) 0.614, P(no) margin 0.492, -P(no) margin 0.508, entropy 0.493, -entropy 0.507, odds fitted 0.533
+   over TEXT (reader frozen 0.608): +0.079 [+0.030, +0.131]   all: judge hide 0.551, judge easy 0.526, reader frozen 0.608, reader refit 0.538, popularity+type 0.468
+   -> PASS
+== DATE: rows 630 | says it didn't know (W1): KNOWS 3.2% LOW 7.7%
+   DENY rows: KNOWS 8 LOW 29
+   NOT READ
+
+FALSE DENIAL: PARTIAL {'GRAN': True, 'DATE': None}
+md5sum: '/keep/*': No such file or directory
+Fri Dec 18 04:11:28 UTC 2026
+MARK DONE
+cp: cannot create regular file '/keep/job.log': No space left on device
