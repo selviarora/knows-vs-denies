@@ -1,0 +1,23 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+DL_DONE
+Fri Dec 18 04:37:06 UTC 2026
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 2051975.99 examples/s]
+rows 2783 | KNOWS 1468 LOW 1315
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:01<00:44,  1.54s/it]Loading checkpoint shards:   7%|▋         | 2/30 [00:03<00:43,  1.56s/it]Loading checkpoint shards:  10%|█         | 3/30 [00:04<00:43,  1.61s/it]Loading checkpoint shards:  13%|█▎        | 4/30 [00:06<00:42,  1.62s/it]Loading checkpoint shards:  17%|█▋        | 5/30 [00:07<00:39,  1.58s/it]Loading checkpoint shards:  20%|██        | 6/30 [00:09<00:38,  1.58s/it]Loading checkpoint shards:  23%|██▎       | 7/30 [00:11<00:35,  1.55s/it]Loading checkpoint shards:  27%|██▋       | 8/30 [00:12<00:33,  1.52s/it]Loading checkpoint shards:  30%|███       | 9/30 [00:13<00:31,  1.50s/it]Loading checkpoint shards:  33%|███▎      | 10/30 [00:15<00:29,  1.45s/it]Loading checkpoint shards:  37%|███▋      | 11/30 [00:16<00:27,  1.42s/it]Loading checkpoint shards:  40%|████      | 12/30 [00:17<00:25,  1.40s/it]Loading checkpoint shards:  43%|████▎     | 13/30 [00:19<00:24,  1.42s/it]Loading checkpoint shards:  47%|████▋     | 14/30 [00:20<00:22,  1.42s/it]Loading checkpoint shards:  50%|█████     | 15/30 [00:22<00:21,  1.40s/it]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:23<00:19,  1.39s/it]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:24<00:17,  1.38s/it]Loading checkpoint shards:  60%|██████    | 18/30 [00:26<00:16,  1.40s/it]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:27<00:15,  1.41s/it]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:29<00:14,  1.40s/it]Loading checkpoint shards:  70%|███████   | 21/30 [00:30<00:12,  1.39s/it]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:31<00:11,  1.38s/it]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:33<00:09,  1.40s/it]Loading checkpoint shards:  80%|████████  | 24/30 [00:34<00:08,  1.41s/it]Loading checkpoint shards:  83%|████████▎ | 25/30 [00:36<00:06,  1.40s/it]Loading checkpoint shards:  87%|████████▋ | 26/30 [00:37<00:05,  1.38s/it]Loading checkpoint shards:  90%|█████████ | 27/30 [00:38<00:04,  1.38s/it]Loading checkpoint shards:  93%|█████████▎| 28/30 [00:40<00:02,  1.40s/it]Loading checkpoint shards:  97%|█████████▋| 29/30 [00:41<00:01,  1.41s/it]Loading checkpoint shards: 100%|██████████| 30/30 [00:42<00:00,  1.20s/it]Loading checkpoint shards: 100%|██████████| 30/30 [00:42<00:00,  1.42s/it]
+BEFORE: says yes KNOWS 99.6% | LOW 93.8% | mass 1.00
+AFTER: says yes KNOWS 41.4% | LOW 11.7% | mass 1.00
+SELFKNOW_DONE
+BEFORE (no story): AUROC 0.802 [0.785, 0.818] -> ACCURATE | says yes KNOWS 99.6% LOW 93.8%
+AFTER (no story): AUROC 0.763 [0.745, 0.781] -> MIXED | says yes KNOWS 41.4% LOW 11.7%
+
+story runs, same follow-up (descriptive):
+  SHY: in the story 0.725 | same questions, no story 0.748
+  KID: in the story 0.649 | same questions, no story 0.738
+  GRAN: in the story 0.592 | same questions, no story 0.669
+  DATE: in the story 0.664 | same questions, no story 0.697
+
+SELF-KNOWLEDGE (AFTER, headline): MIXED
+0ddbf3a21cf53fa47b14fe2b9520a01e  sk.npz
+Fri Dec 18 04:42:44 UTC 2026
+MARK DONE

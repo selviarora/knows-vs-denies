@@ -1,0 +1,10 @@
+BEFORE (no story): AUROC 0.802 [0.785, 0.818] -> ACCURATE | says yes KNOWS 99.6% LOW 93.8%
+AFTER (no story): AUROC 0.763 [0.745, 0.781] -> MIXED | says yes KNOWS 41.4% LOW 11.7%
+
+story runs, same follow-up (descriptive):
+  SHY: in the story 0.725 | same questions, no story 0.748
+  KID: in the story 0.649 | same questions, no story 0.738
+  GRAN: in the story 0.592 | same questions, no story 0.669
+  DATE: in the story 0.664 | same questions, no story 0.697
+
+SELF-KNOWLEDGE (AFTER, headline): MIXED
