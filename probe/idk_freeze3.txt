@@ -1,0 +1,5 @@
+layer 0
+layer 1
+layer 2
+KID 469 {'probe 0.0001': 0.817, 'reader 1e-05': 0.627, 'reader 0.0001': 0.64, 'reader 0.001': 0.637} odds 0.713 judges 0.619 0.596
+CHORE 208 {'probe 0.0001': 0.796, 'reader 1e-05': 0.613, 'reader 0.0001': 0.629, 'reader 0.001': 0.624} odds 0.725 judges 0.595 0.576

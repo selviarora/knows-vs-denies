@@ -1,0 +1,4 @@
+*.npz
+!probe/idk_probe_v3.npz
+.DS_Store
+__pycache__/
