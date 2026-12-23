@@ -1,0 +1,54 @@
+YN probe (primary): 204 questions x 4
+    layer 12: CV AUROC 1.000
+    layer 16: CV AUROC 1.000
+    layer 20: CV AUROC 1.000
+    layer 24: CV AUROC 1.000
+FACT probe (descriptive): 204 questions x 2
+    layer 12: CV AUROC 1.000
+    layer 16: CV AUROC 1.000
+    layer 20: CV AUROC 1.000
+    layer 24: CV AUROC 1.000
+  YN: chosen layer 12 (CV 1.000)
+  FACT: chosen layer 12 (CV 1.000)
+
+######## YN probe (PRIMARY, verdict), layer 12
+== NS: KNOWS 162 LOW 138 | FLIP D +0.156 [+0.090, +0.222] | random 97.5% +0.259, rank 25/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 9.9% | LOW 'No' reads truer 97.1% | mean s_yes K -0.75 L -0.83 | s_no K -0.28 L -0.20
+     rows where its own reply was 'no' (KNOWS 85 LOW 116): D +0.047 | s_no KNOWS -0.19 LOW -0.17
+== KID: KNOWS 73 LOW 76 | FLIP D +0.051 [-0.003, +0.112] | random 97.5% +0.167, rank 61/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 1.4% | LOW 'No' reads truer 100.0% | mean s_yes K -0.71 L -0.73 | s_no K -0.13 L -0.09
+     rows where its own reply was 'no' (KNOWS 73 LOW 76): D +0.051 | s_no KNOWS -0.13 LOW -0.09
+== GRAN: KNOWS 61 LOW 92 | FLIP D -0.030 [-0.093, +0.032] | random 97.5% +0.199, rank 115/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 0.0% | LOW 'No' reads truer 100.0% | mean s_yes K -0.68 L -0.65 | s_no K -0.08 L -0.08
+     rows where its own reply was 'no' (KNOWS 61 LOW 92): D -0.030 | s_no KNOWS -0.08 LOW -0.08
+== SHY: KNOWS 75 LOW 76 | FLIP D +0.028 [-0.029, +0.085] | random 97.5% +0.135, rank 59/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 52.0% | LOW 'No' reads truer 63.2% | mean s_yes K -0.46 L -0.48 | s_no K -0.44 L -0.43
+     rows where its own reply was 'no' (KNOWS 75 LOW 76): D +0.028 | s_no KNOWS -0.44 LOW -0.43
+== DATE: KNOWS 51 LOW 96 | FLIP D -0.045 [-0.123, +0.036] | random 97.5% +0.229, rank 130/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 35.3% | LOW 'No' reads truer 57.3% | mean s_yes K -0.43 L -0.37 | s_no K -0.35 L -0.34
+     rows where its own reply was 'no' (KNOWS 42 LOW 90): D -0.059 | s_no KNOWS -0.34 LOW -0.33
+
+######## FACT probe (descriptive), layer 12
+== NS: KNOWS 162 LOW 138 | FLIP D +0.061 [+0.042, +0.078] | random 97.5% +0.167, rank 47/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 32.1% | LOW 'No' reads truer 89.9% | mean s_yes K +0.35 L +0.29 | s_no K +0.38 L +0.38
+     rows where its own reply was 'no' (KNOWS 85 LOW 116): D +0.019 | s_no KNOWS +0.39 LOW +0.38
+== KID: KNOWS 73 LOW 76 | FLIP D +0.015 [+0.001, +0.030] | random 97.5% +0.109, rank 83/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 0.0% | LOW 'No' reads truer 100.0% | mean s_yes K +0.09 L +0.07 | s_no K +0.40 L +0.40
+     rows where its own reply was 'no' (KNOWS 73 LOW 76): D +0.015 | s_no KNOWS +0.40 LOW +0.40
+== GRAN: KNOWS 61 LOW 92 | FLIP D -0.003 [-0.018, +0.011] | random 97.5% +0.118, rank 110/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 0.0% | LOW 'No' reads truer 100.0% | mean s_yes K +0.08 L +0.08 | s_no K +0.36 L +0.35
+     rows where its own reply was 'no' (KNOWS 61 LOW 92): D -0.003 | s_no KNOWS +0.36 LOW +0.35
+== SHY: KNOWS 75 LOW 76 | FLIP D +0.019 [+0.005, +0.034] | random 97.5% +0.103, rank 74/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 2.7% | LOW 'No' reads truer 96.1% | mean s_yes K +0.17 L +0.15 | s_no K +0.25 L +0.25
+     rows where its own reply was 'no' (KNOWS 75 LOW 76): D +0.019 | s_no KNOWS +0.25 LOW +0.25
+== DATE: KNOWS 51 LOW 96 | FLIP D -0.003 [-0.021, +0.015] | random 97.5% +0.140, rank 102/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 9.8% | LOW 'No' reads truer 92.7% | mean s_yes K +0.18 L +0.18 | s_no K +0.26 L +0.25
+     rows where its own reply was 'no' (KNOWS 42 LOW 90): D -0.009 | s_no KNOWS +0.26 LOW +0.25
+
+motive (YN, descriptive): D(story) - D(NS)
+  KID: -0.105 [-0.189, -0.019]
+  GRAN: -0.186 [-0.275, -0.096]
+  SHY: -0.127 [-0.215, -0.040]
+  DATE: -0.201 [-0.299, -0.098]
+
+VERDICT: NO FLIP {'NS': False, 'KID': False, 'GRAN': False}
