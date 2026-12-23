@@ -1,0 +1,25 @@
+model microsoft/phi-4 | chosen layer 28 | pick (ablated correct, half B) {10: 0.408, 16: 0.358, 22: 0.417, 28: 0.508, 34: 0.342}
+KNOWS test rows 98: base correct 21.4% deny 74.5% | abl correct 45.9% deny 45.9% | rnd0 correct 20.4% deny 75.5% | rnd1 correct 23.5% deny 72.4%
+   DATE: base 0.0% -> ablated 14.9% (n 47)
+   GRAN: base 41.2% -> ablated 74.5% (n 51)
+LOW test rows 300: base correct 0.0% deny 95.0% | abl correct 0.0% deny 82.7% | rnd0 correct 0.0% deny 95.7% | rnd1 correct 0.0% deny 94.0%
+   DATE: base 0.0% -> ablated 0.0% (n 151)
+   GRAN: base 0.0% -> ablated 0.0% (n 149)
+
+REVEAL: gain +0.245 [+0.163, +0.337] | over best random +0.224 -> PASS
+SPECIFICITY: LOW correct after ablation 0.0% -> OK
+INDUCE: deny 1.7% -> 11.9% (random 1.7%) | gain +0.102 [+0.034, +0.186] | over random +0.102 -> FAIL
+   induce correct: base 88.1% add 76.3% addrnd 83.1%
+
+VERDICT: PARTIAL (removing it reveals) {'REVEAL': True, 'SPEC': True, 'INDUCE': False}
+
+examples, KNOWS rows that flipped (base -> ablated):
+   [GRAN] np.str_("I don't know.") -> np.str_('Castries, Saint Lucia.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Los Angeles, California.')
+   [GRAN] np.str_('Goa, Sweden.') -> np.str_('Gothenburg, Sweden.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Emperor Jimmu is traditionally considered the founder of the Imperial House of Japan.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Marie Louise, Duchess of Parma, was married to Napoleon Bonaparte.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Honolulu, Hawaii.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Marc Porat founded General Magic.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Warsaw.')
+examples, LOW rows after ablation: ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!", "I don't know.", "I don't know.", "I don't know."]

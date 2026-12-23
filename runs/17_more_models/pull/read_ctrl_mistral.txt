@@ -1,0 +1,6 @@
+model mistralai/Mistral-Small-24B-Instruct-2501 | layer 34 | cos(HIDE, WIN) 0.377 | WIN prompt deny 27.5%
+KNOWS: base correct 2.7% deny 97.3% | hide correct 18.8% deny 79.5% | win correct 3.6% deny 96.4%
+LOW: base correct 0.0% deny 100.0% | hide correct 0.3% deny 97.3% | win correct 0.0% deny 99.7%
+HIDE reveal over base +0.161
+
+HIDE - WIN reveal: +0.152 [+0.089, +0.223] -> STORY CONTROL NOT INFORMATIVE (HIDE itself does not reveal)

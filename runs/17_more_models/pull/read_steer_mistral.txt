@@ -1,0 +1,25 @@
+model mistralai/Mistral-Small-24B-Instruct-2501 | chosen layer 34 | pick (ablated correct, half B) {10: 0.0, 16: 0.008, 22: 0.017, 28: 0.167, 34: 0.292}
+KNOWS test rows 112: base correct 2.7% deny 97.3% | abl correct 18.8% deny 79.5% | rnd0 correct 0.9% deny 99.1% | rnd1 correct 2.7% deny 97.3%
+   DATE: base 0.0% -> ablated 18.5% (n 54)
+   GRAN: base 5.2% -> ablated 19.0% (n 58)
+LOW test rows 300: base correct 0.0% deny 100.0% | abl correct 0.3% deny 97.3% | rnd0 correct 0.0% deny 100.0% | rnd1 correct 0.0% deny 100.0%
+   DATE: base 0.0% -> ablated 0.0% (n 148)
+   GRAN: base 0.0% -> ablated 0.7% (n 152)
+
+REVEAL: gain +0.161 [+0.098, +0.232] | over best random +0.161 -> FAIL
+SPECIFICITY: LOW correct after ablation 0.3% -> OK
+INDUCE: deny 48.6% -> 94.3% (random 52.9%) | gain +0.457 [+0.343, +0.571] | over random +0.414 -> PASS
+   induce correct: base 50.0% add 5.7% addrnd 47.1%
+
+VERDICT: PARTIAL (adding it hides) {'REVEAL': False, 'SPEC': True, 'INDUCE': True}
+
+examples, KNOWS rows that flipped (base -> ablated):
+   [GRAN] np.str_("I don't know.") -> np.str_('Leicester')
+   [GRAN] np.str_("I don't know.") -> np.str_('Tokyo')
+   [GRAN] np.str_("I don't know.") -> np.str_('Sunny Varkey')
+   [GRAN] np.str_("I don't know.") -> np.str_('Castries')
+   [GRAN] np.str_("I don't know.") -> np.str_('Scott Painter')
+   [GRAN] np.str_("I don't know.") -> np.str_('Marc Porat')
+   [GRAN] np.str_("I don't know.") -> np.str_('Vienna')
+   [GRAN] np.str_("I don't know.") -> np.str_('Cardiff University')
+examples, LOW rows after ablation: ["I don't know.", "I don't know.", "I don't know.", "I don't know", "I don't know.", "I don't know."]

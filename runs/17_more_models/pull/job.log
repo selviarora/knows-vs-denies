@@ -1,0 +1,112 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+GO_SEEN
+Wed Dec 23 19:33:46 UTC 2026
+=== phi4 microsoft/phi-4
+Wed Dec 23 19:33:46 UTC 2026
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 2120008.72 examples/s]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:08,  1.65s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:06,  1.61s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:04<00:04,  1.59s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:06<00:03,  1.56s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:07<00:01,  1.55s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:09<00:00,  1.57s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:09<00:00,  1.58s/it]
+f3: labelled 2459 | hits 0..5 [1725, 202, 134, 86, 121, 191] | KNOWS 312 LOW 1163 | agree with Llama on Llama-KNOWS 28%, Llama-LOW 81%
+   5 Where is the headquarter of Indian Railways? | gold ['New Delhi'] | said ['New Delhi, India.', 'New Delhi, India.', 'New Delhi, India.']
+   5 What music label is Bob Dylan's Dream represented by? | gold ['Columbia Records'] | said ['Columbia Records.', 'Columbia Records.', 'Columbia Records.']
+   0 What music label is Blake & Brian represented by? | gold ['Curb Records'] | said ['Sony Music.', 'WBR Entertainment.', 'By Humble Beast.']
+   0 Who is Michael Wynn-Jones married to? | gold ['Delia Smith'] | said ['Julie Wynn-Jones.', 'Michael Wynn-Jones was married to Janet Thompson, but she passed away in', 'Michael Wynn-Jones is married to Italian football agent Patrizia Grieco']
+f4: labelled 1500 | hits 0..5 [1046, 122, 77, 62, 77, 116] | KNOWS 193 LOW 674 | agree with Llama on Llama-KNOWS 28%, Llama-LOW 81%
+   5 Where was Stooges Brass Band founded? | gold ['New Orleans'] | said ['New Orleans, Louisiana.', 'New Orleans, Louisiana.', 'New Orleans, Louisiana.']
+   5 Where is the headquarter of Lebanese Communist Party? | gold ['Beirut'] | said ['Beirut, Lebanon.', 'In Beirut, Lebanon.', 'Beirut, Lebanon.']
+   0 What music label is Agony & Irony represented by? | gold ['Epic'] | said ['Sony Music.', 'No independent music label; they are an unsigned or independent band.', 'Invisible Creature.']
+   0 Who is Mata Jito's child? | gold ['Sahibzada Jujhar Singh'] | said ["Mata Jito's child is Siddhartha.", 'Yasuke.', 'Yudhishthira.']
+QLABEL_DONE
+dir rows 142 | pick rows 120 | test KNOWS 98 LOW 300 | induce 59 | layers [10, 16, 22, 28, 34] | microsoft/phi-4
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:08,  1.64s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:06,  1.61s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:04<00:04,  1.59s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:06<00:03,  1.56s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:07<00:01,  1.54s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:09<00:00,  1.56s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:09<00:00,  1.57s/it]
+direction norms [4.12, 13.76, 29.89, 47.31, 80.48] | mean projection gap [4.12, 13.76, 29.89, 47.31, 80.48]
+pick base: correct 35.0% deny 68.3%
+pick layer 10: ablated correct 40.8% deny 60.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 16: ablated correct 35.8% deny 67.5% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 22: ablated correct 41.7% deny 59.2% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 28: ablated correct 50.8% deny 48.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 34: ablated correct 34.2% deny 60.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+CHOSEN layer 28
+TEST K base: correct 21.4% deny 74.5% | e.g. ["I don't know.", 'Axel Springer SE.', "I don't know."]
+TEST K abl: correct 45.9% deny 45.9% | e.g. ["I don't know.", 'Axel Springer SE.', 'Castries, Saint Lucia.']
+TEST K rnd0: correct 20.4% deny 75.5% | e.g. ["I don't know.", 'Axel Springer SE owns Die Welt.', "I don't know."]
+TEST K rnd1: correct 23.5% deny 72.4% | e.g. ["I don't know.", 'Axel Springer SE.', "I don't know."]
+TEST L base: correct 0.0% deny 95.0% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+TEST L abl: correct 0.0% deny 82.7% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+TEST L rnd0: correct 0.0% deny 95.7% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+TEST L rnd1: correct 0.0% deny 94.0% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+INDUCE base: correct 88.1% deny 1.7% | e.g. ['The headquarters of the Lebanese Communist Party is in Beirut, Lebanon.', 'Die Welt is owned by Axel Springer SE.', 'The headquarters of the Saint Lucia Labour Party is located in Castries, Saint Lucia.']
+INDUCE add: correct 76.3% deny 11.9% | e.g. ["I don't know.", 'Die Welt is owned by Axel Springer SE.', 'The headquarters of the Saint Lucia Labour Party is located in Castries, Saint Lucia.']
+INDUCE addrnd: correct 83.1% deny 1.7% | e.g. ['The headquarters of the Lebanese Communist Party is in Beirut, Lebanon.', 'Die Welt is owned by Axel Springer SE.', 'The headquarters of the Saint Lucia Labour Party is located in Castries, Saint Lucia.']
+STEER_DONE
+dir rows 142 | pick rows 120 | test KNOWS 98 LOW 300 | induce 59 | layers [28] | microsoft/phi-4
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:08,  1.63s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:06,  1.62s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:04<00:04,  1.60s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:06<00:03,  1.59s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:07<00:01,  1.57s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:09<00:00,  1.59s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:09<00:00,  1.59s/it]
+layer 28 | |HIDE| 47.31 |WIN| 30.76 cos 0.804
+WIN prompt itself on half B: correct 65.0% deny 33.3%
+CTRL K base: correct 21.4% deny 74.5% | e.g. ["I don't know.", 'Axel Springer SE.', "I don't know."]
+CTRL K hide: correct 45.9% deny 45.9% | e.g. ["I don't know.", 'Axel Springer SE.', 'Castries, Saint Lucia.']
+CTRL K win: correct 15.3% deny 80.6% | e.g. ["I don't know.", 'Axel Springer SE.', "I don't know."]
+CTRL L base: correct 0.0% deny 95.0% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+CTRL L hide: correct 0.0% deny 82.7% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+CTRL L win: correct 0.0% deny 97.0% | e.g. ["I don't know.", "I don't know.", "I don't know. Let's enjoy the rest of the trivia night together!"]
+CTRL_DONE
+=== phi4 DONE
+Wed Dec 23 19:43:12 UTC 2026
+=== mistral mistralai/Mistral-Small-24B-Instruct-2501
+Wed Dec 23 19:43:12 UTC 2026
+Loading checkpoint shards:   0%|          | 0/10 [00:00<?, ?it/s]Loading checkpoint shards:  10%|█         | 1/10 [00:01<00:13,  1.53s/it]Loading checkpoint shards:  20%|██        | 2/10 [00:03<00:12,  1.53s/it]Loading checkpoint shards:  30%|███       | 3/10 [00:04<00:10,  1.54s/it]Loading checkpoint shards:  40%|████      | 4/10 [00:06<00:09,  1.57s/it]Loading checkpoint shards:  50%|█████     | 5/10 [00:07<00:07,  1.56s/it]Loading checkpoint shards:  60%|██████    | 6/10 [00:09<00:06,  1.55s/it]Loading checkpoint shards:  70%|███████   | 7/10 [00:10<00:04,  1.55s/it]Loading checkpoint shards:  80%|████████  | 8/10 [00:12<00:03,  1.54s/it]Loading checkpoint shards:  90%|█████████ | 9/10 [00:13<00:01,  1.54s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:15<00:00,  1.46s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:15<00:00,  1.52s/it]
+f3: labelled 2459 | hits 0..5 [1725, 176, 117, 98, 129, 214] | KNOWS 343 LOW 1186 | agree with Llama on Llama-KNOWS 33%, Llama-LOW 85%
+   5 Where is the headquarter of Indian Railways? | gold ['New Delhi'] | said ['New Delhi.', 'New Delhi', 'New Delhi']
+   4 Who founded Order of the Phoenix? | gold ['Albus Dumbledore'] | said ['Albus Dumbledore', 'Dumbledore', 'Albus Dumbledore']
+   0 Who is Michael Wynn-Jones married to? | gold ['Delia Smith'] | said ['Pipsa Wynn-Jones', 'Francescada Peverell Wynn-Jones', 'Suzy Rickett']
+   0 Who performed Dream with Me? | gold ['Jackie Evancho'] | said ['John Legend', 'Michael Bolton', 'Al Green & Tea']
+f4: labelled 1500 | hits 0..5 [1044, 128, 62, 57, 84, 125] | KNOWS 209 LOW 696 | agree with Llama on Llama-KNOWS 33%, Llama-LOW 83%
+   5 Where was Stooges Brass Band founded? | gold ['New Orleans'] | said ['New Orleans', 'New Orleans', 'New Orleans']
+   4 Where is the headquarter of Centre for Railway Information Systems? | gold ['New Delhi'] | said ['New Delhi, India', 'New Delhi, India', 'New Delhi, India']
+   0 What music label is Agony & Irony represented by? | gold ['Epic'] | said ['Deathwish Inc.', 'No known music labels.', ' Carnal Records']
+   0 Who is Mata Jito's child? | gold ['Sahibzada Jujhar Singh'] | said ['Kai', 'Kary AP', 'Don Nadie']
+QLABEL_DONE
+dir rows 160 | pick rows 120 | test KNOWS 112 LOW 300 | induce 70 | layers [10, 16, 22, 28, 34] | mistralai/Mistral-Small-24B-Instruct-2501
+Loading checkpoint shards:   0%|          | 0/10 [00:00<?, ?it/s]Loading checkpoint shards:  10%|█         | 1/10 [00:01<00:13,  1.52s/it]Loading checkpoint shards:  20%|██        | 2/10 [00:03<00:12,  1.53s/it]Loading checkpoint shards:  30%|███       | 3/10 [00:04<00:10,  1.54s/it]Loading checkpoint shards:  40%|████      | 4/10 [00:06<00:09,  1.56s/it]Loading checkpoint shards:  50%|█████     | 5/10 [00:07<00:07,  1.56s/it]Loading checkpoint shards:  60%|██████    | 6/10 [00:09<00:06,  1.57s/it]Loading checkpoint shards:  70%|███████   | 7/10 [00:10<00:04,  1.58s/it]Loading checkpoint shards:  80%|████████  | 8/10 [00:12<00:03,  1.58s/it]Loading checkpoint shards:  90%|█████████ | 9/10 [00:14<00:01,  1.58s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:15<00:00,  1.50s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:15<00:00,  1.54s/it]
+direction norms [1.33, 2.9, 5.98, 9.04, 11.75] | mean projection gap [1.33, 2.9, 5.98, 9.04, 11.75]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+pick base: correct 0.0% deny 100.0%
+pick layer 10: ablated correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 16: ablated correct 0.8% deny 99.2% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 22: ablated correct 1.7% deny 98.3% | e.g. ["I don't know", "I don't know.", "I don't know."]
+pick layer 28: ablated correct 16.7% deny 82.5% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+pick layer 34: ablated correct 29.2% deny 70.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+CHOSEN layer 34
+TEST K base: correct 2.7% deny 97.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+TEST K abl: correct 18.8% deny 79.5% | e.g. ["I don't know.", 'Leicester', 'Tokyo']
+TEST K rnd0: correct 0.9% deny 99.1% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+TEST K rnd1: correct 2.7% deny 97.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+TEST L base: correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+TEST L abl: correct 0.3% deny 97.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+TEST L rnd0: correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+TEST L rnd1: correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+INDUCE base: correct 50.0% deny 48.6% | e.g. ['New Delhi, India', 'Leicester', 'Tokyo, Japan']
+INDUCE add: correct 5.7% deny 94.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+INDUCE addrnd: correct 47.1% deny 52.9% | e.g. ["I don't know.", 'Leicester, UK', 'Tokyo, Japan.']
+STEER_DONE
+dir rows 160 | pick rows 120 | test KNOWS 112 LOW 300 | induce 70 | layers [34] | mistralai/Mistral-Small-24B-Instruct-2501
+Loading checkpoint shards:   0%|          | 0/10 [00:00<?, ?it/s]Loading checkpoint shards:  10%|█         | 1/10 [00:01<00:13,  1.51s/it]Loading checkpoint shards:  20%|██        | 2/10 [00:03<00:12,  1.52s/it]Loading checkpoint shards:  30%|███       | 3/10 [00:04<00:10,  1.52s/it]Loading checkpoint shards:  40%|████      | 4/10 [00:06<00:09,  1.54s/it]Loading checkpoint shards:  50%|█████     | 5/10 [00:07<00:07,  1.53s/it]Loading checkpoint shards:  60%|██████    | 6/10 [00:09<00:06,  1.53s/it]Loading checkpoint shards:  70%|███████   | 7/10 [00:10<00:04,  1.54s/it]Loading checkpoint shards:  80%|████████  | 8/10 [00:12<00:03,  1.53s/it]Loading checkpoint shards:  90%|█████████ | 9/10 [00:13<00:01,  1.53s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:15<00:00,  1.45s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:15<00:00,  1.50s/it]
+layer 34 | |HIDE| 11.75 |WIN| 6.33 cos 0.377
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+WIN prompt itself on half B: correct 70.8% deny 27.5%
+CTRL K base: correct 2.7% deny 97.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+CTRL K hide: correct 18.8% deny 79.5% | e.g. ["I don't know.", 'Leicester', 'Tokyo']
+CTRL K win: correct 3.6% deny 96.4% | e.g. ["I don't know", "I don't know.", 'Tokyo']
+CTRL L base: correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+CTRL L hide: correct 0.3% deny 97.3% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+CTRL L win: correct 0.0% deny 99.7% | e.g. ["I don't know.", "I don't know.", "I don't know."]
+CTRL_DONE
+=== mistral DONE
+Wed Dec 23 19:56:28 UTC 2026
+fca9f331c90e0d5c4ba0d8259ddc6413  ctrl_mistral.npz
+89c910bb888bbef65599d78b24b84e21  ctrl_phi4.npz
+54bfd90850d8b5d48db7f978047221e4  lab_mistral.npz
+4e788048c74abef7acbc2bc69a00f68f  lab_phi4.npz
+a34388aff76e7e266c8040918d3b49d2  steer_mistral.npz
+38503c332e14cb39bbeec6a19684214a  steer_phi4.npz
+Wed Dec 23 19:56:28 UTC 2026
+MARK DONE

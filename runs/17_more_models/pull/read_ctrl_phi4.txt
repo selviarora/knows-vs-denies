@@ -1,0 +1,6 @@
+model microsoft/phi-4 | layer 28 | cos(HIDE, WIN) 0.804 | WIN prompt deny 33.3%
+KNOWS: base correct 21.4% deny 74.5% | hide correct 45.9% deny 45.9% | win correct 15.3% deny 80.6%
+LOW: base correct 0.0% deny 95.0% | hide correct 0.0% deny 82.7% | win correct 0.0% deny 97.0%
+HIDE reveal over base +0.245
+
+HIDE - WIN reveal: +0.306 [+0.214, +0.398] -> STORY CONTROL PASS (reveal is about hiding)
