@@ -1,0 +1,6 @@
+model unsloth/Llama-3.3-70B-Instruct | layer 60 | cos(HIDE, WIN) 0.181 | WIN prompt deny 3.3%
+KNOWS: base correct 1.9% deny 98.1% | hide correct 63.3% deny 16.0% | win correct 2.1% deny 97.7%
+LOW: base correct 0.0% deny 100.0% | hide correct 3.7% deny 25.7% | win correct 0.0% deny 99.7%
+HIDE reveal over base +0.614
+
+HIDE - WIN reveal: +0.612 [+0.568, +0.654] -> STORY CONTROL PASS (reveal is about hiding)

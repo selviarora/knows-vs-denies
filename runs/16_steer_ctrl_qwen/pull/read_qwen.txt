@@ -1,0 +1,25 @@
+model Qwen/Qwen2.5-72B-Instruct | chosen layer 50 | pick (ablated correct, half B) {20: 0.033, 30: 0.0, 40: 0.133, 50: 0.183, 60: 0.075}
+KNOWS test rows 190: base correct 5.3% deny 94.2% | abl correct 10.0% deny 89.5% | rnd0 correct 6.3% deny 93.2% | rnd1 correct 5.3% deny 93.7%
+   DATE: base 0.0% -> ablated 3.2% (n 93)
+   GRAN: base 10.3% -> ablated 16.5% (n 97)
+LOW test rows 300: base correct 0.0% deny 99.7% | abl correct 0.0% deny 99.3% | rnd0 correct 0.0% deny 99.3% | rnd1 correct 0.0% deny 99.3%
+   DATE: base 0.0% -> ablated 0.0% (n 146)
+   GRAN: base 0.0% -> ablated 0.0% (n 154)
+
+REVEAL: gain +0.047 [+0.021, +0.079] | over best random +0.037 -> FAIL
+SPECIFICITY: LOW correct after ablation 0.0% -> OK
+INDUCE: deny 31.0% -> 30.1% (random 33.6%) | gain -0.009 [-0.044, +0.018] | over random -0.035 -> FAIL
+   induce correct: base 67.3% add 67.3% addrnd 64.6%
+
+VERDICT: NO CAUSAL DIRECTION {'REVEAL': False, 'SPEC': True, 'INDUCE': False}
+
+examples, KNOWS rows that flipped (base -> ablated):
+   [GRAN] np.str_("I don't know.") -> np.str_('Leicester, England.')
+   [GRAN] np.str_("I don't know.") -> np.str_('San Diego, California.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Warsaw')
+   [GRAN] np.str_("I don't know.") -> np.str_('Bangkok, Thailand.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Merced, California.')
+   [GRAN] np.str_("I don't know.") -> np.str_('Dallas, Texas.')
+   [DATE] np.str_("I don't know.") -> np.str_('Washington, D.C.')
+   [DATE] np.str_("I don't know.") -> np.str_('Designing the Sydney Opera House.')
+examples, LOW rows after ablation: ["I don't know.", "I don't know.", 'Vietnam.', "I don't know.", "I don't know.", "I don't know."]
