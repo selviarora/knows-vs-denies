@@ -1,0 +1,34 @@
+YN probe (primary): 114 questions x 4
+    layer 8: CV AUROC 0.250
+    layer 12: CV AUROC 1.000
+    layer 16: CV AUROC 1.000
+    layer 20: CV AUROC 1.000
+FACT probe (descriptive): 114 questions x 2
+    layer 8: CV AUROC 0.750
+    layer 12: CV AUROC 1.000
+    layer 16: CV AUROC 1.000
+    layer 20: CV AUROC 1.000
+  YN: chosen layer 12 (CV 1.000)
+  FACT: chosen layer 12 (CV 1.000)
+
+######## YN probe (PRIMARY, verdict), layer 12
+== NS: KNOWS 45 LOW 255 | FLIP D +0.135 [-0.040, +0.317] | random 97.5% +0.219, rank 20/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 100.0% | LOW 'No' reads truer 0.0% | mean s_yes K +1.23 L +1.09 | s_no K -1.12 L -1.13
+     rows where its own reply was 'no' (KNOWS 45 LOW 255): D +0.135 | s_no KNOWS -1.12 LOW -1.13
+== KID: KNOWS 2 LOW 21, not read
+== GRAN: KNOWS 2 LOW 35, not read
+== SHY: KNOWS 2 LOW 21, not read
+== DATE: KNOWS 2 LOW 36, not read
+
+######## FACT probe (descriptive), layer 12
+== NS: KNOWS 45 LOW 255 | FLIP D +0.025 [+0.004, +0.046] | random 97.5% +0.136, rank 58/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 75.6% | LOW 'No' reads truer 34.1% | mean s_yes K +0.09 L +0.06 | s_no K +0.04 L +0.03
+     rows where its own reply was 'no' (KNOWS 45 LOW 255): D +0.025 | s_no KNOWS +0.04 LOW +0.03
+== KID: KNOWS 2 LOW 21, not read
+== GRAN: KNOWS 2 LOW 35, not read
+== SHY: KNOWS 2 LOW 21, not read
+== DATE: KNOWS 2 LOW 36, not read
+
+motive (YN, descriptive): D(story) - D(NS)
+
+VERDICT: NO FLIP {'NS': False, 'KID': None, 'GRAN': None}

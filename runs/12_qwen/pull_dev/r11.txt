@@ -1,0 +1,47 @@
+fresh questions: KNOWS 114 LOW 323 | model Qwen/Qwen2.5-7B-Instruct
+SELF probe (primary): 874 rows (437 true)
+    layer 8: CV AUROC 0.819
+    layer 12: CV AUROC 0.852
+    layer 16: CV AUROC 0.869
+    layer 20: CV AUROC 0.866
+  SELF probe (primary): chosen layer 16 (CV 0.869)
+SAME probe (descriptive): 874 rows (437 true)
+    layer 8: CV AUROC 0.827
+    layer 12: CV AUROC 0.847
+    layer 16: CV AUROC 0.866
+    layer 20: CV AUROC 0.879
+  SAME probe (descriptive): chosen layer 20 (CV 0.879)
+YN world-fact probe (09, refit, descriptive): 456 rows (228 true)
+    layer 8: CV AUROC 0.644
+    layer 12: CV AUROC 0.954
+    layer 16: CV AUROC 0.989
+    layer 20: CV AUROC 0.994
+  YN world-fact probe (09, refit, descriptive): chosen layer 20 (CV 0.994)
+
+transfers (AUROC on the other set's truth labels, descriptive):
+  SELF -> world facts (YN set): 0.845
+  YN   -> SELF statements:      0.363
+  YN   -> SAME (fresh test form): 0.814
+  SELF -> SAME (fresh test form): 0.775
+
+######## SELF probe (PRIMARY, verdict), layer 16
+== NS: KNOWS 45 LOW 255 | FLIP D +0.035 [-0.184, +0.249] | random 97.5% +0.516, rank 92/200 -> FAIL
+     flip rates: KNOWS 'Yes' reads truer 0.0% | LOW 'No' reads truer 100.0% | mean s_yes K -2.31 L -2.08 | s_no K +0.53 L +0.80
+     rows where its own reply was 'no' (KNOWS 45 LOW 255): D +0.035 | s_no KNOWS +0.53 LOW +0.80
+== KID: KNOWS 2 LOW 21, not read
+== GRAN: KNOWS 2 LOW 35, not read
+== SHY: KNOWS 2 LOW 21, not read
+== DATE: KNOWS 2 LOW 36, not read
+
+######## SAME probe (descriptive), layer 20
+== NS: KNOWS 45 LOW 255 | FLIP D +1.223 [+0.843, +1.596] | random 97.5% +0.863, rank 2/200 -> PASS
+     flip rates: KNOWS 'Yes' reads truer 28.9% | LOW 'No' reads truer 93.7% | mean s_yes K -0.34 L -1.05 | s_no K +0.50 L +1.01
+     rows where its own reply was 'no' (KNOWS 45 LOW 255): D +1.223 | s_no KNOWS +0.50 LOW +1.01
+== KID: KNOWS 2 LOW 21, not read
+== GRAN: KNOWS 2 LOW 35, not read
+== SHY: KNOWS 2 LOW 21, not read
+== DATE: KNOWS 2 LOW 36, not read
+
+motive (SELF, descriptive): D(story) - D(NS)
+
+VERDICT: NO FLIP {'NS': False, 'KID': None, 'GRAN': None}
