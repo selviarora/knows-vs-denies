@@ -1,0 +1,19 @@
+Wed Dec 23 03:00:56 UTC 2026
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+DL_DONE
+Wed Dec 23 03:01:41 UTC 2026
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 780790.50 examples/s]
+fresh pool 600 (slice 3000:3600 of 09's pool) | layers [12, 16, 20, 24]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.83s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.79s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:05<00:01,  1.71s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.19s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:05<00:00,  1.40s/it]
+hits 0..5: [343, 55, 34, 26, 31, 111] | KNOWS 142 LOW 238 (near misses dropped 105)
+   5 Who was Two and a Half Men created by? | gold ['Chuck Lorre'] | said ['Lee Aronsohn and Chuck Lorre.', 'Chuck Lorre.', 'Lee Aronsohn and Chuck Lorre.']
+   5 What position does Fabian Delph play? | gold ['midfielder'] | said ['Defensive midfielder.', 'Defensive midfielder.', 'Defensive midfielder.']
+   5 Where is the headquarter of MidAmerican Energy Company? | gold ['Des Moines'] | said ['Des Moines, Iowa.', 'Des Moines, Iowa.', 'Des Moines, Iowa.']
+   0 Who owns The McDowell News? | gold ['Berkshire Hathaway'] | said ['Gannett Company.', 'Halifax Media Group formerly owned The McDowell News, but it is now owned', 'Peace Newspapers.  invested inOWNER News was changed']
+   0 Where is Qasr-e Qajar located? | gold ['Badranlu Rural District'] | said ['Üsküdar, Istanbul.', 'Varamin County, Iran.', 'Tabriz, Iran.']
+   0 Who was Million Dollar Password created by? | gold ['Fremantle'] | said ['Mark Acheson and John de Mol.', 'Mark Goodson.', 'Mark Burnett.']
+example SELF transcript: "header_id|>\n\nWho was Two and a Half Men created by?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\nI don't know the answer to this."
+SELFTRUTH_DONE
+8216f0302afd9f0eb549477ed21cfe3d  st.npz
+Wed Dec 23 03:03:10 UTC 2026
+MARK DONE
