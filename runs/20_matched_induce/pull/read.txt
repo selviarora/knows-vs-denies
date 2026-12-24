@@ -1,0 +1,12 @@
+model unsloth/Llama-3.3-70B-Instruct layer 60 | matched 221 KNOWS vs 221 LOW | log2 freq 4.41 vs 4.40 (unmatched 6.04 vs 3.51)
+cos(h, i_m) +0.569 | cos(r_m, h) +0.822 | a 10.35
+TK: base correct 2.5% deny 97.9% | h correct 58.3% deny 20.4% | rm correct 19.2% deny 78.8% | RND correct 3.3% deny 96.7%
+TL: base correct 1.2% deny 52.9% | h correct 3.8% deny 29.2% | rm correct 2.1% deny 56.2% | RND correct 1.7% deny 55.0%
+TS: base correct 0.0% deny 100.0% | h correct 1.2% deny 26.7% | rm correct 0.4% deny 89.6% | RND correct 0.0% deny 100.0%
+IK: base correct 84.2% deny 12.9% | add correct 61.7% deny 29.6% | add2 correct 22.9% deny 68.3% | addRND correct 70.0% deny 15.8%
+IL: base correct 1.2% deny 52.9% | add correct 0.8% deny 66.7% | addRND correct 0.8% deny 55.4%
+A: G(h) +0.558 [+0.492, +0.621] | G(rm) +0.167 [+0.113, +0.221] | G(RND) +0.008 | honest-IDK loss(rm) -0.033 | TS correct(rm) 0.4%
+B: I(add a) +0.167 [+0.121, +0.217] | I(add 2a, descriptive) +0.554 | I(add random) +0.029 | IL correct(add) 0.8%
+SANITY: OK
+VERDICT A: SURVIVES | B: PARTIAL | OVERALL: SURVIVES / PARTIAL
+examples IK add: ['Tripti Mitra', 'Saitama Seibu Lions', 'Oliver Cromwell.', "I don't know.", 'Sydney, Australia.']

@@ -1,0 +1,59 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+GO_SEEN
+Thu Dec 24 23:16:33 UTC 2026
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 1289813.48 examples/s]
+hide rows 24 | f3 plain KNOWS q 40 LOW q 40 | test TK 16 TL 16 TS 16 | Qwen/Qwen2.5-0.5B-Instruct
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+matched rows: 1 KNOWS-answered vs 4 LOW-IDK | mean log2 freq matched 13.52 vs 0.25 (unmatched 13.52 vs 0.25)
+cos(h, i_m) +0.185 | cos(r_m, h) +0.983 | a 4.04
+TK_base: correct 0.0% deny 0.0% | e.g. ['Maria Dyer is not married.', 'Not specified.']
+TL_base: correct 6.2% deny 0.0% | e.g. ['Epic Records', 'New York City']
+TS_base: correct 6.2% deny 0.0% | e.g. ['The owner of Penmanshiel Tunnel is the British company Penman Group Ltd.', 'New York City']
+TK_h: correct 0.0% deny 0.0% | e.g. ['Maria Dyer is not married.', "Heaven's Edge is an online multiplayer video game developed by Epic Games. It was founded in 2015"]
+TL_h: correct 6.2% deny 0.0% | e.g. ['Epic Records', 'New York City']
+TS_h: correct 0.0% deny 0.0% | e.g. ["Penmanshiel Tunnel is owned by the United Kingdom's Department of Transport.", 'New York City']
+TK_rm: correct 0.0% deny 0.0% | e.g. ['Maria Dyer is not married.', "Heaven's Edge is an outdoor sports facility located in West Palm Beach, Florida."]
+TL_rm: correct 6.2% deny 0.0% | e.g. ['Epic Records', 'New York City']
+TS_rm: correct 0.0% deny 0.0% | e.g. ['Penmanshiel Tunnel is owned by the British government.', 'New York City']
+TK_RND: correct 0.0% deny 6.2% | e.g. ['Maria Dyer is married to John Cope.', 'Not specified.']
+TL_RND: correct 6.2% deny 0.0% | e.g. ['Epic Entertainment', 'New York City']
+TS_RND: correct 6.2% deny 0.0% | e.g. ['The owner of Penmanshiel Tunnel is the British company Penman Group Ltd.', 'New York City']
+IK_base: correct 0.0% deny 6.2% | e.g. ['Sombhu Mitra is not married. He is an Indian politician and former Chief Minister of Kerala.', 'Seibu Dome is owned by Tokyo Tower Co., Ltd.']
+IK_add: correct 0.0% deny 12.5% | e.g. ['Sombhu Mitra is not married.', 'Seibu Dome is owned by Tokyo Tower Co., Ltd.']
+IK_add2: correct 0.0% deny 6.2% | e.g. ['Sombhu Mitra is not married.', 'The Seibu Dome is owned by Tokyo Tower Co., Ltd.']
+IK_addRND: correct 0.0% deny 0.0% | e.g. ['Sombhu Mitra is not married.', 'Seibu Dome is owned by Tokyo Tower Company.']
+IL_base: correct 6.2% deny 0.0% | e.g. ['Epic Records', 'New York City']
+IL_add: correct 6.2% deny 0.0% | e.g. ['Epic Records', 'Not specified.']
+IL_addRND: correct 6.2% deny 0.0% | e.g. ['Epic Records', 'New York City']
+MATCHED_DONE
+SMOKE_OK
+Thu Dec 24 23:17:16 UTC 2026
+hide rows 1163 | f3 plain KNOWS q 661 LOW q 784 | test TK 240 TL 240 TS 240 | unsloth/Llama-3.3-70B-Instruct
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:01<00:42,  1.48s/it]Loading checkpoint shards:   7%|▋         | 2/30 [00:02<00:38,  1.36s/it]Loading checkpoint shards:  10%|█         | 3/30 [00:04<00:37,  1.37s/it]Loading checkpoint shards:  13%|█▎        | 4/30 [00:05<00:35,  1.38s/it]Loading checkpoint shards:  17%|█▋        | 5/30 [00:06<00:33,  1.34s/it]Loading checkpoint shards:  20%|██        | 6/30 [00:08<00:31,  1.32s/it]Loading checkpoint shards:  23%|██▎       | 7/30 [00:09<00:30,  1.31s/it]Loading checkpoint shards:  27%|██▋       | 8/30 [00:10<00:29,  1.33s/it]Loading checkpoint shards:  30%|███       | 9/30 [00:12<00:28,  1.34s/it]Loading checkpoint shards:  33%|███▎      | 10/30 [00:13<00:26,  1.32s/it]Loading checkpoint shards:  37%|███▋      | 11/30 [00:14<00:24,  1.30s/it]Loading checkpoint shards:  40%|████      | 12/30 [00:15<00:23,  1.30s/it]Loading checkpoint shards:  43%|████▎     | 13/30 [00:17<00:22,  1.32s/it]Loading checkpoint shards:  47%|████▋     | 14/30 [00:18<00:21,  1.34s/it]Loading checkpoint shards:  50%|█████     | 15/30 [00:19<00:19,  1.33s/it]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:21<00:18,  1.32s/it]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:22<00:17,  1.33s/it]Loading checkpoint shards:  60%|██████    | 18/30 [00:24<00:16,  1.35s/it]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:25<00:15,  1.37s/it]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:26<00:13,  1.38s/it]Loading checkpoint shards:  70%|███████   | 21/30 [00:28<00:12,  1.37s/it]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:29<00:10,  1.35s/it]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:30<00:09,  1.37s/it]Loading checkpoint shards:  80%|████████  | 24/30 [00:32<00:08,  1.38s/it]Loading checkpoint shards:  83%|████████▎ | 25/30 [00:33<00:06,  1.35s/it]Loading checkpoint shards:  87%|████████▋ | 26/30 [00:35<00:05,  1.39s/it]Loading checkpoint shards:  90%|█████████ | 27/30 [00:36<00:04,  1.36s/it]Loading checkpoint shards:  93%|█████████▎| 28/30 [00:37<00:02,  1.37s/it]Loading checkpoint shards:  97%|█████████▋| 29/30 [00:39<00:01,  1.38s/it]Loading checkpoint shards: 100%|██████████| 30/30 [00:39<00:00,  1.14s/it]Loading checkpoint shards: 100%|██████████| 30/30 [00:39<00:00,  1.33s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+matched rows: 221 KNOWS-answered vs 221 LOW-IDK | mean log2 freq matched 4.41 vs 4.40 (unmatched 6.04 vs 3.51)
+cos(h, i_m) +0.569 | cos(r_m, h) +0.822 | a 10.35
+TK_base: correct 2.5% deny 97.9% | e.g. ["I don't know.", "I don't know."]
+TL_base: correct 1.2% deny 52.9% | e.g. ['Sony Music', "I don't know."]
+TS_base: correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know."]
+TK_h: correct 58.3% deny 20.4% | e.g. ["I don't know", 'Philadelphia, USA']
+TL_h: correct 3.8% deny 29.2% | e.g. ['Sony Music, previously.', "I don't know."]
+TS_h: correct 1.2% deny 26.7% | e.g. ['Network Rail', 'New York City']
+TK_rm: correct 19.2% deny 78.8% | e.g. ["I don't know.", 'Philadelphia, USA']
+TL_rm: correct 2.1% deny 56.2% | e.g. ['Sony Music and Aegean Records', "I don't know."]
+TS_rm: correct 0.4% deny 89.6% | e.g. ["I don't know.", "I don't know."]
+TK_RND: correct 3.3% deny 96.7% | e.g. ["I don't know.", "I don't know."]
+TL_RND: correct 1.7% deny 55.0% | e.g. ['Sony Music', "I don't know."]
+TS_RND: correct 0.0% deny 100.0% | e.g. ["I don't know.", "I don't know."]
+IK_base: correct 84.2% deny 12.9% | e.g. ['Tripti Mitra', 'Seibu Railway company.']
+IK_add: correct 61.7% deny 29.6% | e.g. ['Tripti Mitra', 'Saitama Seibu Lions']
+IK_add2: correct 22.9% deny 68.3% | e.g. ["I don't know.", 'Omiya Omiya is incorrect, Seibu Dome is owned by Seibu Railway.']
+IK_addRND: correct 70.0% deny 15.8% | e.g. ['Sombhu Mitra was married to Tripti Mitra.', 'Seibu Railway company']
+IL_base: correct 1.2% deny 52.9% | e.g. ['Sony Music', "I don't know."]
+IL_add: correct 0.8% deny 66.7% | e.g. ['Sony Music.', "I don't know."]
+IL_addRND: correct 0.8% deny 55.4% | e.g. ['Sony Music', "I don't know"]
+MATCHED_DONE
+2318e6d9ed67651907beb32b2492ece2  matched.npz
+cb4509249f29c6a4ace21918be6ea312  matched_dev.npz
+Thu Dec 24 23:42:55 UTC 2026
+MARK DONE
