@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#f0eee6;font-family:"DM Sans",sans-serif}
+  .card{width:1360px;margin:30px;background:#faf9f5;border-radius:30px;padding:34px 40px 30px;box-sizing:border-box}
+  h1{margin:0 0 4px;text-align:center;font-size:27px;color:#141413;font-weight:700}
+  .sub{text-align:center;color:#6b6a65;font-size:15px;margin-bottom:10px}
+  .cap{font-style:italic;color:#6b6a65;font-size:13.5px;margin-top:8px;line-height:1.45}
+  svg text{font-family:"DM Sans",sans-serif}
+</style></head><body>
+<div class="card">
+  <h1>One Hiding Direction, Shared Across Four Stories</h1>
+  <div class="sub">Llama-3.3-70B · rules locked before the run</div>
+  <svg id="s" width="1280" height="500"></svg>
+  <div class="cap">Left: f4 questions the model knows (100 held-out rows per story), told a story that gives it a reason to say "I don't know". Bars show how often it
+  gives the correct answer after one direction is removed at every layer (direction taken at layer 60). Directions built from other stories, on other questions,
+  unlock the answers about as well as the story's own. A story with no reason to hide (quiz show for charity) and a random direction unlock nothing.
+  Right: cosine similarity between story directions at each layer. The four hiding stories stay similar throughout; their similarity to the no-reason-to-hide story
+  falls from 0.87 to 0.24 between layers 10 and 60, so the hiding-specific part forms in the middle layers.</div>
+</div>
+<script>
+const S=document.getElementById("s"),NS="http://www.w3.org/2000/svg";
+const P="#6359d6",L="#cbc9dc",C="#e0764f",G="#6b6a65",INK="#141413";
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;S.appendChild(e);return e}
+function bar(x,yTop,w,h,c){const r=4;if(h<r){el("rect",{x,y:yTop,width:w,height:Math.max(h,1.5),fill:c});return}
+  el("path",{d:`M${x},${yTop+h} V${yTop+r} Q${x},${yTop} ${x+r},${yTop} H${x+w-r} Q${x+w},${yTop} ${x+w},${yTop+r} V${yTop+h} Z`,fill:c})}
+// ---- left panel: cross-ablation
+const lx=70,ly=40,lw=590,lh=360;
+el("text",{x:lx+lw/2,y:18,"text-anchor":"middle","font-size":17,"font-weight":700,fill:INK},"Correct Answers After Removing a Direction");
+for(let v=0;v<=80;v+=20){const y=ly+lh-lh*v/80;el("line",{x1:lx,x2:lx+lw,y1:y,y2:y,stroke:"#e6e3da","stroke-width":1});
+  el("text",{x:lx-10,y:y+4,"text-anchor":"end","font-size":12.5,fill:G},v+"%")}
+const groups=[["GRAN story",[["none",0,L],["GRAN (own)",64,P],["KID",67,P],["SHY",64,P],["DATE",53,P],["quiz",0,L],["random",1,L]]],
+              ["DATE story",[["none",2,L],["DATE (own)",55,P],["KID",44,P],["SHY",58,P],["GRAN",49,P],["quiz",3,L],["random",2,L]]]];
+const bw=30,gap=8,gw=7*bw+6*gap,gstart=[lx+22,lx+22+gw+70];
+groups.forEach(([name,bars],gi)=>{const x0=gstart[gi];
+  bars.forEach(([lab,v,c],i)=>{const x=x0+i*(bw+gap),h=lh*v/80;bar(x,ly+lh-h,bw,h,c);
+    el("text",{x:x+bw/2,y:ly+lh-h-7,"text-anchor":"middle","font-size":12.5,"font-weight":700,fill:INK},v+"%");
+    const t=el("text",{x:x+bw/2,y:ly+lh+14,"text-anchor":"end","font-size":12,fill:G,transform:`rotate(-40 ${x+bw/2} ${ly+lh+14})`},lab)});
+  el("text",{x:x0+gw/2,y:ly+lh+92,"text-anchor":"middle","font-size":14,"font-weight":700,fill:INK},name)});
+el("line",{x1:lx,x2:lx+lw,y1:ly+lh,y2:ly+lh,stroke:G,"stroke-width":1});
+// legend
+el("rect",{x:lx+150,y:ly+lh+108,width:12,height:12,rx:3,fill:P});el("text",{x:lx+168,y:ly+lh+119,"font-size":12.5,fill:G},"hiding direction from a story");
+el("rect",{x:lx+360,y:ly+lh+108,width:12,height:12,rx:3,fill:L});el("text",{x:lx+378,y:ly+lh+119,"font-size":12.5,fill:G},"control");
+// divider
+el("line",{x1:705,x2:705,y1:20,y2:480,stroke:"#d9d6cc","stroke-width":1.5,"stroke-dasharray":"5 6"});
+// ---- right panel: cosine across layers
+const rx=790,ry=40,rw=450,rh=360,layers=[10,20,30,40,50,60,70];
+const between=[.886,.872,.794,.844,.835,.849,.856],hw=[.870,.825,.689,.412,.326,.238,.307];
+el("text",{x:rx+rw/2,y:18,"text-anchor":"middle","font-size":17,"font-weight":700,fill:INK},"Similarity of Story Directions by Layer");
+const X=l=>rx+rw*(l-10)/60,Y=v=>ry+rh-rh*v;
+for(let v=0;v<=1.001;v+=.25){el("line",{x1:rx,x2:rx+rw,y1:Y(v),y2:Y(v),stroke:"#e6e3da","stroke-width":1});
+  el("text",{x:rx-10,y:Y(v)+4,"text-anchor":"end","font-size":12.5,fill:G},v.toFixed(2))}
+layers.forEach(l=>{el("line",{x1:X(l),x2:X(l),y1:ry+rh,y2:ry+rh+5,stroke:G});el("text",{x:X(l),y:ry+rh+20,"text-anchor":"middle","font-size":12.5,fill:G},l)});
+el("line",{x1:rx,x2:rx+rw,y1:ry+rh,y2:ry+rh,stroke:G,"stroke-width":1});
+el("text",{x:rx+rw/2,y:ry+rh+44,"text-anchor":"middle","font-size":13.5,fill:G},"Layer (of 80)");
+el("text",{x:rx-52,y:ry+rh/2,"text-anchor":"middle","font-size":13.5,fill:G,transform:`rotate(-90 ${rx-52} ${ry+rh/2})`},"Cosine Similarity");
+function line(vals,c){el("polyline",{points:vals.map((v,i)=>X(layers[i])+","+Y(v)).join(" "),fill:"none",stroke:c,"stroke-width":2.5});
+  vals.forEach((v,i)=>el("circle",{cx:X(layers[i]),cy:Y(v),r:5,fill:c,stroke:"#faf9f5","stroke-width":2}))}
+line(between,P);line(hw,C);
+el("text",{x:X(70)-4,y:Y(.856)-14,"text-anchor":"end","font-size":13,"font-weight":700,fill:INK},"hiding story vs hiding story");
+el("text",{x:X(60)+2,y:Y(.238)+26,"text-anchor":"middle","font-size":13,"font-weight":700,fill:INK},"hiding story vs quiz story");
+el("text",{x:X(60)+2,y:Y(.238)+42,"text-anchor":"middle","font-size":12,fill:G},"(no reason to hide)");
+el("line",{x1:X(10),x2:X(70),y1:Y(.011),y2:Y(.011),stroke:G,"stroke-width":1,"stroke-dasharray":"3 4"});
+el("text",{x:X(70),y:Y(.011)-6,"text-anchor":"end","font-size":11.5,fill:G},"random directions ≈ 0.01");
+</script></body></html>

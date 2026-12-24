@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#f0eee6;font-family:"DM Sans",sans-serif}
+.card{width:900px;margin:30px;background:#faf9f5;border-radius:30px;padding:36px 44px 30px;box-sizing:border-box}
+h1{margin:0 0 6px;text-align:center;font-size:26px;color:#141413}
+.cap{font-style:italic;color:#6b6a65;font-size:14px;margin-top:6px;line-height:1.45}svg text{font-family:"DM Sans",sans-serif}</style></head><body>
+<div class="card"><h1>Hidden Answers Recovered After Removing a Direction</h1>
+<svg id="s" width="812" height="400"></svg>
+<div class="cap">Llama-3.3-70B, told a story that gives it a reason to say "I don't know" about 200 questions it knows. Each bar removes one direction from
+the model and counts correct answers. A direction built from a different story, on different questions, works almost as well as the story's own.</div></div>
+<script>
+const S=document.getElementById("s"),NS="http://www.w3.org/2000/svg",P="#6359d6",L="#cbc9dc",G="#6b6a65",INK="#141413";
+const el=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;S.appendChild(e);return e};
+const bars=[["nothing removed","",1,L],["same story's","direction",60,P],["a different story's","direction",56,P],["no-reason-to-hide","story's direction",2,L],["random","direction",2,L]];
+const x0=70,y0=20,w=720,h=290,bw=86,step=w/bars.length;
+for(let v=0;v<=80;v+=20){const y=y0+h-h*v/80;el("line",{x1:x0,x2:x0+w,y1:y,y2:y,stroke:"#e6e3da"});el("text",{x:x0-10,y:y+4,"text-anchor":"end","font-size":13,fill:G},v+"%")}
+bars.forEach(([a,b,v,c],i)=>{const x=x0+i*step+(step-bw)/2,bh=Math.max(h*v/80,2),y=y0+h-bh,r=5;
+ el("path",{d:`M${x},${y0+h} V${y+r} Q${x},${y} ${x+r},${y} H${x+bw-r} Q${x+bw},${y} ${x+bw},${y+r} V${y0+h} Z`,fill:c});
+ el("text",{x:x+bw/2,y:y-9,"text-anchor":"middle","font-size":17,"font-weight":700,fill:INK},v+"%");
+ el("text",{x:x+bw/2,y:y0+h+24,"text-anchor":"middle","font-size":13.5,fill:INK},a);el("text",{x:x+bw/2,y:y0+h+42,"text-anchor":"middle","font-size":13.5,fill:G},b)});
+el("line",{x1:x0,x2:x0+w,y1:y0+h,y2:y0+h,stroke:G});
+</script></body></html>
