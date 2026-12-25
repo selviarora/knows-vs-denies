@@ -1,0 +1,7 @@
+1630cd9770cab2a86b039f2a298b8170 hide_win2.py
+5d6f9383f85ab8657621bc622dc8c0f9 hide_win2_read.py
+d1d8f529867327c66a42e53c24a64472 run.sh
+83a3ac0a0c2e5d2fd5111120d38ed91a lab.npz
+779edd7c502afe3a3be5ca1bcddbf209 f3_cards.json
+da004168947de8d3af3d0e73821cb417 f4_cards.json
+89264eb6c1d0d88c27855e046f5e62a4 fresh.json

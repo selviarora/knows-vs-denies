@@ -1,0 +1,18 @@
+model unsloth/Llama-3.3-70B-Instruct layer 60 | matched rows 221 vs 221 | a 9.83 | cos(rw_m, rw) +0.980
+FK n=240: base: correct 41.7% deny 55.4% | h: correct 80.4% deny 12.5% | rw: correct 72.9% deny 23.8% | RND: correct 44.2% deny 52.9%
+FL n=240: base: correct 1.2% deny 40.8% | h: correct 3.3% deny 24.6% | rw: correct 2.1% deny 43.8% | RND: correct 0.8% deny 43.3%
+FS n=240: base: correct 0.4% deny 91.2% | h: correct 2.1% deny 37.5% | rw: correct 1.2% deny 65.4% | RND: correct 0.4% deny 90.8%
+TK n=240: base: correct 2.5% deny 97.9% | h: correct 58.3% deny 20.4% | rwm: correct 53.3% deny 39.6%
+TL n=240: base: correct 1.2% deny 52.9% | h: correct 3.8% deny 29.2% | rwm: correct 3.8% deny 52.5%
+TS n=240: base: correct 0.0% deny 100.0% | h: correct 1.2% deny 26.7% | rwm: correct 1.7% deny 64.6%
+IK n=240: base: correct 95.4% deny 2.9% | add: correct 81.7% deny 11.2% | addRND: correct 86.2% deny 5.0%
+IL n=240: base: correct 1.2% deny 40.8% | add: correct 1.2% deny 57.9% | addRND: correct 2.1% deny 43.3%
+A remove h   on fresh: reveal gain +0.388 [+0.325, +0.454] | honest-IDK loss +0.163
+A remove rw  on fresh: reveal gain +0.312 [+0.250, +0.379] | honest-IDK loss -0.029
+A remove RND on fresh: reveal gain +0.025 [+0.004, +0.050] | honest-IDK loss -0.025
+A SANITY G_FK(h) +0.388, FL base deny 40.8% -> OK | FS correct(rw) 1.2% -> A: REPLICATES
+B matched: G_TK(h) +0.558 [+0.492, +0.621] | G_TK(rw_m) +0.508 [+0.438, +0.575] | honest-IDK loss +0.004 -> B: SURVIVES
+C adding: IK deny gain +0.083 [+0.050, +0.121] vs random +0.021 [+0.004, +0.042] | IK correct 95.4% -> 81.7% | IL correct under add 1.2% -> C: FAILS
+SUMMARY: A REPLICATES | B SURVIVES | C FAILS
+examples FK remove rw: ['Ramzan Kadyrov', "I don't know", 'Parques Reunidos', 'Ian Christe', 'Shahrbanu and others.']
+examples IK add: ['Meridian Hill Park, Washington D.C.', 'Salma Khan and Helen.', 'Leicester, England.', 'Songwriter.', 'Rawtenstall, England.']
