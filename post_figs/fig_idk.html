@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#ffffff;font-family:"DM Sans",sans-serif}
+.card{width:1240px;margin:30px;background:#faf9f5;border-radius:30px;padding:30px 36px 20px;box-sizing:border-box}
+svg text{font-family:"DM Sans",sans-serif}</style></head><body>
+<!-- data: runs/22_hide_minus_win/pull/read.txt (3g: base, h, r, rw, RND; f4 TK/TL) | older version: runs/19_hide_vs_idk/pull/read.txt (3e, Llama-3.3-70B, L60, f4, n=240 per row, greedy). left = TK correct, right = TL deny (honest IDK) -->
+<div class="card"><svg id="s" width="1168" height="420"></svg></div>
+<script>
+const S=document.getElementById("s"),NS="http://www.w3.org/2000/svg",P="#6359d6",O="#e0764f",T="#2f8f83",L="#cbc9dc",G="#6b6a65",INK="#141413";
+const el=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;S.appendChild(e);return e};
+const cats=[["nothing","removed",L],["full hiding","direction",P],["first try","(minus IDK)",O],["refined","(charity, minus IDK)",T],["random","direction",L]];
+const panels=[["correct answers on known questions (with a story)",[2.5,58.3,24.2,52.9,3.3]],["\u201cI don\u2019t know\u201d on unknown questions (no story)",[52.9,29.2,57.5,52.9,55.0]]];
+const PW=560,gap=48,y0=40,h=270,bw=70;
+panels.forEach(([lab,vals],pi)=>{const x0=pi*(PW+gap)+46,w=PW-46,step=w/cats.length;
+ el("text",{x:x0-36,y:y0-20,"font-size":14,fill:INK,"font-weight":700},lab);
+ for(let v=0;v<=80;v+=20){const y=y0+h-h*v/80;el("line",{x1:x0,x2:x0+w,y1:y,y2:y,stroke:"#e6e3da"});el("text",{x:x0-8,y:y+4,"text-anchor":"end","font-size":12,fill:G},v+"%")}
+ cats.forEach(([a,b,c],i)=>{const v=vals[i],x=x0+i*step+(step-bw)/2,bh=Math.max(h*v/80,2),y=y0+h-bh,r=4;
+  el("path",{d:`M${x},${y0+h} V${y+r} Q${x},${y} ${x+r},${y} H${x+bw-r} Q${x+bw},${y} ${x+bw},${y+r} V${y0+h} Z`,fill:c});
+  el("text",{x:x+bw/2,y:y-8,"text-anchor":"middle","font-size":15,"font-weight":700,fill:INK},v.toFixed(1)+"%");
+  el("text",{x:x+bw/2,y:y0+h+22,"text-anchor":"middle","font-size":12.5,fill:INK},a);el("text",{x:x+bw/2,y:y0+h+39,"text-anchor":"middle","font-size":12,fill:G},b)});
+ el("line",{x1:x0,x2:x0+w,y1:y0+h,y2:y0+h,stroke:G})});
+el("line",{x1:PW+gap/2+10,x2:PW+gap/2+10,y1:10,y2:380,stroke:"#d9d6cc","stroke-width":1.5,"stroke-dasharray":"5 6"});
+</script></body></html>

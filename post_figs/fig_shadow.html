@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#ffffff;font-family:"DM Sans",system-ui,sans-serif}
+text{font-family:"DM Sans",system-ui,sans-serif}
+.card{width:960px;margin:30px;background:#faf9f5;border-radius:30px;padding:20px 20px 0;box-sizing:border-box}</style></head><body>
+<!-- data: cos(h, i) = 0.55 (runs/19_hide_vs_idk and 22_hide_minus_win read.txt); angle = arccos(0.55) = 56.6 deg. schematic 2D sketch, lengths not to scale -->
+<div class="card"><svg width="920" height="520" viewBox="0 0 940 520" preserveAspectRatio="xMidYMid meet">
+<defs>
+<marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6359d6"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#e07a50"/></marker>
+<marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2e9184"/></marker>
+</defs><g transform="translate(60,0)">
+<line x1="170" y1="400" x2="810" y2="400" stroke="#e07a50" stroke-width="4" marker-end="url(#o)"/>
+<text x="810" y="430" text-anchor="end" font-size="17" fill="#e07a50" font-weight="600">"I don't know" direction</text>
+<line x1="170" y1="402" x2="401.0" y2="402" stroke="#e07a50" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+<text x="285.5" y="456" text-anchor="middle" font-size="15" fill="#c4602f">shadow (shared part)</text>
+<line x1="401.0" y1="49.23084514170864" x2="401.0" y2="400" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="170" y1="400" x2="401.0" y2="49.23084514170864" stroke="#6359d6" stroke-width="4" marker-end="url(#p)"/>
+<text x="413.0" y="43.23084514170864" font-size="17" fill="#6359d6" font-weight="600">hiding direction</text>
+<line x1="170" y1="400" x2="170" y2="49.23084514170864" stroke="#2e9184" stroke-width="4" marker-end="url(#t)"/>
+<text x="158" y="53.23084514170864" text-anchor="end" font-size="17" fill="#2e9184" font-weight="600">leftover</text>
+<text x="158" y="73.23084514170864" text-anchor="end" font-size="14" fill="#2e9184">(hiding minus shadow)</text>
+<path d="M188,400 L188,382 L170,382" fill="none" stroke="#2e9184" stroke-width="2"/>
+
+<path d="M250,400 A80,80 0 0 0 214.0,333.1868276460398" fill="none" stroke="#999" stroke-width="1.5"/>
+<text x="262" y="366" font-size="14" fill="#777">57° (cosine 0.55)</text>
+</g></svg></div></body></html>

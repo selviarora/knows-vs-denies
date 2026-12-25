@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#ffffff;font-family:"DM Sans",sans-serif}
+.card{width:1240px;margin:30px;background:#faf9f5;border-radius:30px;padding:36px 44px 30px;box-sizing:border-box}
+h1{margin:0 0 4px;text-align:center;font-size:26px;color:#141413}.sub{text-align:center;color:#6b6a65;font-size:15px}
+.cap{font-style:italic;color:#6b6a65;font-size:14px;margin-top:4px;line-height:1.45}svg text{font-family:"DM Sans",sans-serif}</style></head><body>
+<!-- data: runs/18_geometry read.txt (3d geometry: within/between cos per layer, hide-vs-win); 2D sketch from cosines --><div class="card"><svg id="s" width="1152" height="430"></svg>
+</div>
+<script>
+const S=document.getElementById("s"),NS="http://www.w3.org/2000/svg",P="#6359d6",C="#e0764f",G="#6b6a65",INK="#141413";
+const el=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;S.appendChild(e);return e};
+const deg=c=>Math.acos(c)*180/Math.PI;
+const panels=[["Layer 10",.886,.870],["Layer 30",.794,.689],["Layer 60",.849,.238]];
+const W=1152/3,len=230,oy=330;
+const defs=el("defs",{});
+[["P",P],["C",C]].forEach(([id,c])=>{const m=document.createElementNS(NS,"marker");m.setAttribute("id","h"+id);m.setAttribute("viewBox","0 0 10 10");m.setAttribute("refX","7");m.setAttribute("refY","5");
+ m.setAttribute("markerWidth","5");m.setAttribute("markerHeight","5");m.setAttribute("orient","auto");const p=document.createElementNS(NS,"path");p.setAttribute("d","M0,0 L10,5 L0,10 z");p.setAttribute("fill",c);m.appendChild(p);defs.appendChild(m)});
+panels.forEach(([name,between,hw],i)=>{const ox=W*i+W/2,half=deg(between)/2;
+ const arrow=(a,c,id,w)=>{const r=a*Math.PI/180,L=Math.min(len,(W/2-24)/Math.max(Math.abs(Math.sin(r)),1e-6));el("line",{x1:ox,y1:oy,x2:ox+L*Math.sin(r),y2:oy-L*Math.cos(r),stroke:c,"stroke-width":w,"stroke-linecap":"round","marker-end":`url(#h${id})`})};
+ [-half,-half/3,half/3,half].forEach(a=>arrow(a,P,"P",3));
+ const qa=deg(hw)-half/2;arrow(-qa,C,"C",3.5);
+ el("circle",{cx:ox,cy:oy,r:5,fill:INK});
+ el("text",{x:ox,y:oy+40,"text-anchor":"middle","font-size":18,"font-weight":700,fill:INK},name);
+ el("text",{x:ox,y:oy+62,"text-anchor":"middle","font-size":14,fill:G},`hiding vs charity: cos ${hw.toFixed(2)}`);
+ if(i<2)el("line",{x1:W*(i+1),x2:W*(i+1),y1:40,y2:400,stroke:"#d9d6cc","stroke-width":1.5,"stroke-dasharray":"5 6"})});
+el("rect",{x:400,y:6,width:14,height:14,rx:3,fill:P});el("text",{x:420,y:18,"font-size":14,fill:G},"4 hiding stories");
+el("rect",{x:560,y:6,width:14,height:14,rx:3,fill:C});el("text",{x:580,y:18,"font-size":14,fill:G},"charity story (no reason to hide)");
+</script></body></html>

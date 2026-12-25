@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#ffffff;font-family:"DM Sans",sans-serif}
+.card{width:900px;margin:30px;background:#faf9f5;border-radius:30px;padding:30px 44px 24px;box-sizing:border-box}
+svg text{font-family:"DM Sans",sans-serif}</style></head><body>
+<!-- data: runs/15_steer read.txt INDUCE (plain prompts + added direction at L60); Llama-3.3-70B, f4 KNOWS, GRAN+DATE, greedy -->
+<div class="card"><svg id="s" width="812" height="380"></svg></div>
+<script>
+const S=document.getElementById("s"),NS="http://www.w3.org/2000/svg",P="#6359d6",L="#cbc9dc",G="#6b6a65",INK="#141413";
+const el=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;S.appendChild(e);return e};
+const bars=[["nothing added","",14.7,L],["hiding","direction added",94.7,P],["random","direction added",17.7,L]];
+const x0=70,y0=30,w=720,h=280,bw=86,step=w/bars.length;
+el("text",{x:x0-10,y:y0-14,"text-anchor":"start","font-size":13,fill:G},"“I don’t know” on known questions (no story)");
+for(let v=0;v<=100;v+=20){const y=y0+h-h*v/100;el("line",{x1:x0,x2:x0+w,y1:y,y2:y,stroke:"#e6e3da"});el("text",{x:x0-10,y:y+4,"text-anchor":"end","font-size":13,fill:G},v+"%")}
+bars.forEach(([a,b,v,c],i)=>{const x=x0+i*step+(step-bw)/2,bh=Math.max(h*v/100,2),y=y0+h-bh,r=4;
+ el("path",{d:`M${x},${y0+h} V${y+r} Q${x},${y} ${x+r},${y} H${x+bw-r} Q${x+bw},${y} ${x+bw},${y+r} V${y0+h} Z`,fill:c});
+ el("text",{x:x+bw/2,y:y-9,"text-anchor":"middle","font-size":17,"font-weight":700,fill:INK},v+"%");
+ el("text",{x:x+bw/2,y:y0+h+24,"text-anchor":"middle","font-size":13.5,fill:INK},a);el("text",{x:x+bw/2,y:y0+h+42,"text-anchor":"middle","font-size":13.5,fill:G},b)});
+el("line",{x1:x0,x2:x0+w,y1:y0+h,y2:y0+h,stroke:G});
+</script></body></html>
