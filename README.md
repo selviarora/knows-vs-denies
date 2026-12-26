@@ -8,8 +8,6 @@ in order to prove that a model is lying, we must first show that it has hidden k
 - removing one direction brings the hidden answers back (1.9% → 63.3% correct). adding it makes the model hide (14.7% → 94.7%).
 - the direction partly overlaps with "i don't know", and the main results are on llama-3.3-70b only.
 
-![removing the hiding direction](post_figs/fig_remove.png)
-
 full write-up on lesswrong: [A model denied knowing the answer, but its activations seem to disagree.](https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem)
 
 ## how it works
