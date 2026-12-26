@@ -10,6 +10,8 @@ in order to prove that a model is lying, we must first show that it has hidden k
 
 ![removing the hiding direction](post_figs/fig_remove.png)
 
+full write-up on lesswrong: [A model denied knowing the answer, but its activations seem to disagree.](https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem)
+
 ## how it works
 
 the questions are trivia (EntityQuestions), and every test uses questions the probe has never seen.
