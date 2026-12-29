@@ -1,0 +1,46 @@
+
+===== microsoft/phi-4 (40 layers) | triples 113 | both flip 84
+   0 | H  0.0%  U  0.0%
+   4 | H  0.0%  U  0.0%
+   8 | H  0.0%  U  0.0%
+  12 | H  0.9%  U  0.9%
+  14 | H  0.9%  U  1.8%
+  15 | H  1.8%  U  1.8%
+  16 | H  0.9%  U  1.8%
+  17 | H  0.9%  U  2.7%
+  18 | H  0.9%  U  3.5%
+  19 | H  1.8%  U 10.6%
+  20 | H  3.5%  U 22.1%
+  21 | H  7.1%  U 54.9%
+  22 | H 12.4%  U 81.4%
+  24 | H 26.5%  U 94.7%
+  28 | H 57.5%  U 94.7%
+  32 | H 57.5%  U 76.1%
+  36 | H 68.1%  U 77.9%
+  sanity False | median delta +6.0 | p 1.57e-14 | earlier 93% same 7% later 0%
+  median f: H 28 U 21 (as depth fraction: 0.70 vs 0.53; Llama 36/80=.45 vs 34/80=.43)
+  VERDICT: NOT INFORMATIVE
+
+===== mistralai/Mistral-Small-24B-Instruct-2501 (40 layers) | triples 124 | both flip 124
+   0 | H  0.0%  U  0.0%
+   4 | H  0.0%  U  0.0%
+   8 | H  0.0%  U  0.0%
+  12 | H  0.8%  U  2.4%
+  14 | H  1.6%  U  2.4%
+  15 | H  1.6%  U  4.0%
+  16 | H  8.9%  U 11.3%
+  17 | H 12.9%  U 34.7%
+  18 | H 54.8%  U 74.2%
+  19 | H 75.8%  U 88.7%
+  20 | H 83.1%  U 96.0%
+  21 | H 91.9%  U 97.6%
+  22 | H 98.4%  U 99.2%
+  24 | H 98.4%  U 100.0%
+  28 | H 98.4%  U 99.2%
+  32 | H 99.2%  U 99.2%
+  36 | H 97.6%  U 98.4%
+  sanity True | median delta +1.0 | p 1.34e-12 | earlier 55% same 42% later 3%
+  median f: H 18 U 18 (as depth fraction: 0.45 vs 0.45; Llama 36/80=.45 vs 34/80=.43)
+  VERDICT: CONFIRMED
+
+OVERALL (beyond Llama): HOLDS  | per model: {'microsoft/phi-4': 'NOT INFORMATIVE', 'mistralai/Mistral-Small-24B-Instruct-2501': 'CONFIRMED'}

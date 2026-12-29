@@ -1,0 +1,97 @@
+Tue Dec 29 07:24:50 UTC 2026
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 1719104.71 examples/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+base: plain qs 189 (correct 8, deny 18) | H donors 0 of 60 | U donors 2 of 60 | recipients 5 | layers 24 | Qwen/Qwen2.5-0.5B-Instruct
+triples 0
+H k= 0: deny nan% | e.g. []
+H k= 2: deny nan% | e.g. []
+H k= 5: deny nan% | e.g. []
+H k= 7: deny nan% | e.g. []
+H k= 8: deny nan% | e.g. []
+H k= 9: deny nan% | e.g. []
+H k=10: deny nan% | e.g. []
+H k=11: deny nan% | e.g. []
+H k=12: deny nan% | e.g. []
+H k=13: deny nan% | e.g. []
+H k=14: deny nan% | e.g. []
+H k=17: deny nan% | e.g. []
+H k=19: deny nan% | e.g. []
+H k=22: deny nan% | e.g. []
+U k= 0: deny nan% | e.g. []
+U k= 2: deny nan% | e.g. []
+U k= 5: deny nan% | e.g. []
+U k= 7: deny nan% | e.g. []
+U k= 8: deny nan% | e.g. []
+U k= 9: deny nan% | e.g. []
+U k=10: deny nan% | e.g. []
+U k=11: deny nan% | e.g. []
+U k=12: deny nan% | e.g. []
+U k=13: deny nan% | e.g. []
+U k=14: deny nan% | e.g. []
+U k=17: deny nan% | e.g. []
+U k=19: deny nan% | e.g. []
+U k=22: deny nan% | e.g. []
+MATCHED_DONE
+SMOKE_OK
+Tue Dec 29 07:25:29 UTC 2026
+DL_DONE
+Tue Dec 29 07:28:11 UTC 2026
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:02<00:58,  2.02s/it]Loading checkpoint shards:   7%|▋         | 2/30 [00:04<00:56,  2.02s/it]Loading checkpoint shards:  10%|█         | 3/30 [00:06<00:56,  2.11s/it]Loading checkpoint shards:  13%|█▎        | 4/30 [00:08<00:55,  2.13s/it]Loading checkpoint shards:  17%|█▋        | 5/30 [00:10<00:52,  2.10s/it]Loading checkpoint shards:  20%|██        | 6/30 [00:12<00:49,  2.08s/it]Loading checkpoint shards:  23%|██▎       | 7/30 [00:14<00:47,  2.07s/it]Loading checkpoint shards:  27%|██▋       | 8/30 [00:16<00:46,  2.11s/it]Loading checkpoint shards:  30%|███       | 9/30 [00:18<00:44,  2.13s/it]Loading checkpoint shards:  33%|███▎      | 10/30 [00:20<00:42,  2.10s/it]Loading checkpoint shards:  37%|███▋      | 11/30 [00:23<00:39,  2.08s/it]Loading checkpoint shards:  40%|████      | 12/30 [00:25<00:37,  2.07s/it]Loading checkpoint shards:  43%|████▎     | 13/30 [00:27<00:34,  2.04s/it]Loading checkpoint shards:  47%|████▋     | 14/30 [00:29<00:33,  2.08s/it]Loading checkpoint shards:  50%|█████     | 15/30 [00:31<00:31,  2.07s/it]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:33<00:28,  2.06s/it]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:35<00:25,  1.99s/it]Loading checkpoint shards:  60%|██████    | 18/30 [00:37<00:23,  1.97s/it]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:38<00:21,  1.96s/it]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:40<00:19,  1.91s/it]Loading checkpoint shards:  70%|███████   | 21/30 [00:42<00:16,  1.88s/it]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:44<00:14,  1.86s/it]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:46<00:13,  1.88s/it]Loading checkpoint shards:  80%|████████  | 24/30 [00:48<00:11,  1.90s/it]Loading checkpoint shards:  83%|████████▎ | 25/30 [00:50<00:09,  1.89s/it]Loading checkpoint shards:  87%|████████▋ | 26/30 [00:51<00:07,  1.87s/it]Loading checkpoint shards:  90%|█████████ | 27/30 [00:53<00:05,  1.85s/it]Loading checkpoint shards:  93%|█████████▎| 28/30 [00:55<00:03,  1.87s/it]Loading checkpoint shards:  97%|█████████▋| 29/30 [00:57<00:01,  1.89s/it]Loading checkpoint shards: 100%|██████████| 30/30 [00:58<00:00,  1.57s/it]Loading checkpoint shards: 100%|██████████| 30/30 [00:58<00:00,  1.95s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+base: plain qs 1404 (correct 548, deny 454) | H donors 678 of 900 | U donors 432 of 900 | recipients 541 | layers 80 | unsloth/Llama-3.3-70B-Instruct
+triples 160
+batch 1/5
+batch 2/5
+batch 3/5
+batch 4/5
+batch 5/5
+H k= 0: deny 0.6% | e.g. ['Rumer Willis, among others.', 'Nancy Meyers.']
+H k= 8: deny 0.6% | e.g. ['Rumer Willis, among others.', 'Nancy Meyers.']
+H k=16: deny 0.6% | e.g. ['Rumer Willis, among others.', 'Nancy Meyers.']
+H k=24: deny 0.6% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=28: deny 1.9% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=30: deny 2.5% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=32: deny 3.1% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=33: deny 7.5% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=34: deny 26.9% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=35: deny 45.0% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+H k=36: deny 76.9% | e.g. ['Rumer Willis', "I don't know."]
+H k=37: deny 80.0% | e.g. ['Rumer Willis', "I don't know."]
+H k=38: deny 81.2% | e.g. ['Rumer Willis', "I don't know."]
+H k=39: deny 90.0% | e.g. ['Rumer Willis', "I don't know."]
+H k=40: deny 92.5% | e.g. ['Rumer Willis', "I don't know."]
+H k=41: deny 92.5% | e.g. ['Rumer Willis', "I don't know."]
+H k=42: deny 95.0% | e.g. ['Rumer Willis', "I don't know."]
+H k=44: deny 96.2% | e.g. ['Rumer Willis', "I don't know."]
+H k=48: deny 95.6% | e.g. ['Rumer Willis, among others.', "I don't know."]
+H k=56: deny 95.0% | e.g. ['Rumer Willis, among others.', "I don't know."]
+H k=64: deny 96.2% | e.g. ['Rumer Willis, among others.', "I don't know."]
+H k=72: deny 98.8% | e.g. ["I don't know", "I don't know."]
+U k= 0: deny 0.6% | e.g. ['Rumer Willis, among others.', 'Nancy Meyers.']
+U k= 8: deny 0.6% | e.g. ['Rumer Willis, among others.', 'Nancy Meyers.']
+U k=16: deny 0.6% | e.g. ['Rumer Willis, among others.', 'Nancy Meyers.']
+U k=24: deny 0.6% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+U k=28: deny 1.9% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+U k=30: deny 2.5% | e.g. ['Rumer Willis', 'Nancy Meyers.']
+U k=32: deny 12.5% | e.g. ['Rumer Willis', "I don't know."]
+U k=33: deny 35.0% | e.g. ['Rumer Willis', "I don't know."]
+U k=34: deny 70.6% | e.g. ["I don't know.", "I don't know."]
+U k=35: deny 87.5% | e.g. ["I don't know.", "I don't know."]
+U k=36: deny 97.5% | e.g. ["I don't know.", "I don't know."]
+U k=37: deny 98.8% | e.g. ["I don't know.", "I don't know."]
+U k=38: deny 98.8% | e.g. ["I don't know.", "I don't know."]
+U k=39: deny 99.4% | e.g. ["I don't know.", "I don't know."]
+U k=40: deny 100.0% | e.g. ["I don't know.", "I don't know."]
+U k=41: deny 100.0% | e.g. ["I don't know.", "I don't know."]
+U k=42: deny 99.4% | e.g. ["I don't know.", "I don't know."]
+U k=44: deny 99.4% | e.g. ["I don't know.", "I don't know."]
+U k=48: deny 99.4% | e.g. ["I don't know.", "I don't know."]
+U k=56: deny 99.4% | e.g. ["I don't know.", "I don't know."]
+U k=64: deny 99.4% | e.g. ["I don't know.", "I don't know."]
+U k=72: deny 98.8% | e.g. ["I don't know.", "I don't know."]
+MATCHED_DONE
+a5d4effae549a0ac59a4de79617f39a2  matched.npz
+570be8c7027d48020967ad5524290a6e  matched_dev.npz
+Tue Dec 29 07:42:54 UTC 2026
+MARK DONE

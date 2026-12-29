@@ -1,0 +1,5 @@
+15a6ed89c9090dcfa2cd9e66137e2732
+f89ecfd844bb91810ea6dd00be055ab5
+391191d6d79aa3d37c3f65d523626580
+f069f2900586b1a6d6d1eff6ba3a4c67
+# post-lock edit (dec 29, before publishing): removed a name/cost note from PREREG.md; no rule or code changed. old 15a6ed89c9090dcfa2cd9e66137e2732 new b4ebfcce4435bf33c5c5f1f6e523aa2b

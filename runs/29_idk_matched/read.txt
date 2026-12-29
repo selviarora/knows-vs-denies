@@ -1,0 +1,36 @@
+triples 160 | both arms flip 158 | never flip: H 2 U 0
+
+  k  | H deny  U deny
+   0 |  0.0%   0.0%
+   8 |  0.0%   0.0%
+  16 |  0.0%   0.0%
+  24 |  0.0%   0.0%
+  28 |  0.0%   0.0%
+  30 |  0.0%   0.6%
+  32 |  0.6%   6.2%
+  33 |  3.8%  28.1%
+  34 | 20.6%  68.8%
+  35 | 42.5%  85.0%
+  36 | 73.8%  96.2%
+  37 | 83.1%  98.1%
+  38 | 84.4%  98.8%
+  39 | 90.0%  100.0%
+  40 | 95.0%  100.0%
+  41 | 95.0%  100.0%
+  42 | 95.6%  100.0%
+  44 | 96.2%  100.0%
+  48 | 96.9%  100.0%
+  56 | 98.1%  100.0%
+  64 | 97.5%  100.0%
+  72 | 98.8%  99.4%
+
+sanity: >=100 both-flip triples True | k=0 denial <= 10% both arms True
+
+PRIMARY IQR(f_H) = 1.8 | IQR(f_U) = 2.0 | D = 0.2  95% CI [-1.0, 1.0]
+VERDICT: NOT CONFIRMED (the story setup makes it sharp)
+
+secondary:
+  H: median f 36 | share f in [35,36] 54% | JUMP 53.1 | first-flip counts [(np.int64(32), np.int64(1)), (np.int64(33), np.int64(5)), (np.int64(34), np.int64(27)), (np.int64(35), np.int64(35)), (np.int64(36), np.int64(50)), (np.int64(37), np.int64(15)), (np.int64(38), np.int64(9)), (np.int64(39), np.int64(6)), (np.int64(40), np.int64(4)), (np.int64(42), np.int64(1)), (np.int64(44), np.int64(1)), (np.int64(48), np.int64(1)), (np.int64(56), np.int64(2)), (np.int64(64), np.int64(1))]
+  U: median f 34 | share f in [35,36] 28% | JUMP 56.9 | first-flip counts [(np.int64(30), np.int64(1)), (np.int64(32), np.int64(10)), (np.int64(33), np.int64(34)), (np.int64(34), np.int64(64)), (np.int64(35), np.int64(26)), (np.int64(36), np.int64(18)), (np.int64(37), np.int64(2)), (np.int64(38), np.int64(2)), (np.int64(39), np.int64(1))]
+  spearman(f_H, recipient entity_frequency) = SignificanceResult(statistic=np.float64(0.09625125740551552), pvalue=np.float64(0.2289576599190594))
+  spearman(f_U, recipient entity_frequency) = SignificanceResult(statistic=np.float64(0.11337733253241147), pvalue=np.float64(0.1560761422066292))

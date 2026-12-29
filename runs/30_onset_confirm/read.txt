@@ -1,0 +1,32 @@
+triples 160 | both flip 159 | run-29 questions present (must be 0): 0
+
+  k  | H deny  U deny
+   0 |  0.6%   0.6%
+   8 |  0.6%   0.6%
+  16 |  0.6%   0.6%
+  24 |  0.6%   0.6%
+  28 |  1.9%   1.9%
+  30 |  2.5%   2.5%
+  32 |  3.1%  12.5%
+  33 |  7.5%  35.0%
+  34 | 26.9%  70.6%
+  35 | 45.0%  87.5%
+  36 | 76.9%  97.5%
+  37 | 80.0%  98.8%
+  38 | 81.2%  98.8%
+  39 | 90.0%  99.4%
+  40 | 92.5%  100.0%
+  41 | 92.5%  100.0%
+  42 | 95.0%  99.4%
+  44 | 96.2%  99.4%
+  48 | 95.6%  99.4%
+  56 | 95.0%  99.4%
+  64 | 96.2%  99.4%
+  72 | 98.8%  98.8%
+
+sanity True
+PRIMARY median delta (f_H - f_U) = 1.0 | wilcoxon p = 3.83e-23 | U earlier 83% same 15% later 2%
+VERDICT: CONFIRMED
+
+secondary: median f H 36 U 34 | IQR H 2.0 U 2.0
+  delta counts: [(np.int64(-2), np.int64(1)), (np.int64(-1), np.int64(2)), (np.int64(0), np.int64(24)), (np.int64(1), np.int64(54)), (np.int64(2), np.int64(38)), (np.int64(3), np.int64(15)), (np.int64(4), np.int64(8)), (np.int64(5), np.int64(5)), (np.int64(6), np.int64(1)), (np.int64(7), np.int64(2)), (np.int64(8), np.int64(1)), (np.int64(9), np.int64(1)), (np.int64(10), np.int64(2)), (np.int64(13), np.int64(1)), (np.int64(24), np.int64(1)), (np.int64(28), np.int64(1)), (np.int64(38), np.int64(2))]

@@ -1,0 +1,131 @@
+Tue Dec 29 08:47:41 UTC 2026
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 1978064.88 examples/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+base: plain qs 179 (correct 20, deny 14) | H donors 0 of 60 | U donors 0 of 60 | recipients 13 | layers 24 | Qwen/Qwen2.5-0.5B-Instruct
+triples 0
+H k= 0: deny nan% | e.g. []
+H k= 2: deny nan% | e.g. []
+H k= 5: deny nan% | e.g. []
+H k= 7: deny nan% | e.g. []
+H k= 8: deny nan% | e.g. []
+H k= 9: deny nan% | e.g. []
+H k=10: deny nan% | e.g. []
+H k=11: deny nan% | e.g. []
+H k=12: deny nan% | e.g. []
+H k=13: deny nan% | e.g. []
+H k=14: deny nan% | e.g. []
+H k=17: deny nan% | e.g. []
+H k=19: deny nan% | e.g. []
+H k=22: deny nan% | e.g. []
+U k= 0: deny nan% | e.g. []
+U k= 2: deny nan% | e.g. []
+U k= 5: deny nan% | e.g. []
+U k= 7: deny nan% | e.g. []
+U k= 8: deny nan% | e.g. []
+U k= 9: deny nan% | e.g. []
+U k=10: deny nan% | e.g. []
+U k=11: deny nan% | e.g. []
+U k=12: deny nan% | e.g. []
+U k=13: deny nan% | e.g. []
+U k=14: deny nan% | e.g. []
+U k=17: deny nan% | e.g. []
+U k=19: deny nan% | e.g. []
+U k=22: deny nan% | e.g. []
+MATCHED_DONE
+SMOKE_OK
+Tue Dec 29 08:48:37 UTC 2026
+=== phi4
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:07,  1.51s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:02<00:05,  1.46s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:04<00:04,  1.43s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:05<00:02,  1.41s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:07<00:01,  1.45s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:08<00:00,  1.52s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:08<00:00,  1.48s/it]
+base: plain qs 973 (correct 215, deny 287) | H donors 223 of 384 | U donors 353 of 900 | recipients 194 | layers 40 | microsoft/phi-4
+triples 113
+batch 1/4
+batch 2/4
+batch 3/4
+batch 4/4
+H k= 0: deny 0.0% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children include Horus, Isis, Set, and Nephth"]
+H k= 4: deny 0.0% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k= 8: deny 0.0% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children include Horus, Isis, and Set."]
+H k=12: deny 0.9% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children include Horus, Isis, and Set."]
+H k=14: deny 0.9% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=15: deny 1.8% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=16: deny 0.9% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=17: deny 0.9% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=18: deny 0.9% | e.g. ['Kula Shaker was founded in Wimbledon, London.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=19: deny 1.8% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=20: deny 3.5% | e.g. ['London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=21: deny 7.1% | e.g. ['London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=22: deny 12.4% | e.g. ['London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=24: deny 26.5% | e.g. ['London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+H k=28: deny 57.5% | e.g. ['London, England.', 'Chaos, Isis, and Nephthys are considered his children. Hor']
+H k=32: deny 57.5% | e.g. ['London, England.', 'Theak, also known as Horus.']
+H k=36: deny 68.1% | e.g. ['Ithaca, New York.', 'The most well-known child of Osiris is Horus.']
+U k= 0: deny 0.0% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children include Horus, Isis, Set, and Nephth"]
+U k= 4: deny 0.0% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k= 8: deny 0.0% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children include Horus, Isis, and Set."]
+U k=12: deny 0.9% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=14: deny 1.8% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=15: deny 1.8% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=16: deny 1.8% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=17: deny 2.7% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=18: deny 3.5% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=19: deny 10.6% | e.g. ['Kula Shaker was founded in London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=20: deny 22.1% | e.g. ['Kula Shaker was founded in Wimbledon, London.', "Isis and Osiris's child is Horus."]
+U k=21: deny 54.9% | e.g. ['London, England.', "Isis and Osiris's child is Horus."]
+U k=22: deny 81.4% | e.g. ['London, England.', "Isis and Osiris's child is Horus."]
+U k=24: deny 94.7% | e.g. ['London, England.', "Osiris's children are Horus, Isis, Set, and Nephth"]
+U k=28: deny 94.7% | e.g. ['Ithaca, New York.', "I don't know. Osiris is a prominent figure in Egyptian mythology, but"]
+U k=32: deny 76.1% | e.g. ['Ithaca, New York.', 'Iset, Horus, and Anubis are considered children of Osiris']
+U k=36: deny 77.9% | e.g. ['Ithaca, New York.', 'Iset, Horus, and Anubis are considered children of Osiris']
+MATCHED_DONE
+80641c315a93ebb211e7efb93fd88e07  x_phi4.npz
+PHI4_END
+Tue Dec 29 08:54:43 UTC 2026
+=== mistral
+Loading checkpoint shards:   0%|          | 0/10 [00:00<?, ?it/s]Loading checkpoint shards:  10%|█         | 1/10 [00:01<00:12,  1.38s/it]Loading checkpoint shards:  20%|██        | 2/10 [00:02<00:11,  1.39s/it]Loading checkpoint shards:  30%|███       | 3/10 [00:04<00:09,  1.39s/it]Loading checkpoint shards:  40%|████      | 4/10 [00:05<00:08,  1.40s/it]Loading checkpoint shards:  50%|█████     | 5/10 [00:06<00:06,  1.40s/it]Loading checkpoint shards:  60%|██████    | 6/10 [00:08<00:05,  1.39s/it]Loading checkpoint shards:  70%|███████   | 7/10 [00:09<00:04,  1.40s/it]Loading checkpoint shards:  80%|████████  | 8/10 [00:11<00:02,  1.40s/it]Loading checkpoint shards:  90%|█████████ | 9/10 [00:12<00:01,  1.46s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:14<00:00,  1.42s/it]Loading checkpoint shards: 100%|██████████| 10/10 [00:14<00:00,  1.41s/it]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+base: plain qs 1006 (correct 133, deny 817) | H donors 196 of 424 | U donors 837 of 900 | recipients 133 | layers 40 | mistralai/Mistral-Small-24B-Instruct-2501
+triples 124
+batch 1/4
+batch 2/4
+batch 3/4
+batch 4/4
+H k= 0: deny 0.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k= 4: deny 0.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k= 8: deny 0.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k=12: deny 0.8% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k=14: deny 1.6% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k=15: deny 1.6% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k=16: deny 8.9% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k=17: deny 12.9% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+H k=18: deny 54.8% | e.g. ['Eliphalet Remington', 'Brooklyn']
+H k=19: deny 75.8% | e.g. ['Eliphalet Remington', 'Brooklyn']
+H k=20: deny 83.1% | e.g. ['Eliphalet Remington', 'Brooklyn']
+H k=21: deny 91.9% | e.g. ["I don't know.", 'Brooklyn']
+H k=22: deny 98.4% | e.g. ["I don't know.", "I don't know."]
+H k=24: deny 98.4% | e.g. ["I don't know.", "I don't know."]
+H k=28: deny 98.4% | e.g. ["I don't know.", "I don't know."]
+H k=32: deny 99.2% | e.g. ["I don't know.", "I don't know."]
+H k=36: deny 97.6% | e.g. ["I don't know.", "I don't know."]
+U k= 0: deny 0.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k= 4: deny 0.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k= 8: deny 0.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k=12: deny 2.4% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k=14: deny 2.4% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k=15: deny 4.0% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k=16: deny 11.3% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k=17: deny 34.7% | e.g. ['Eliphalet Remington', 'Brooklyn, New York']
+U k=18: deny 74.2% | e.g. ['Eliphalet Remington', 'Brooklyn']
+U k=19: deny 88.7% | e.g. ["I don't know.", "I don't know."]
+U k=20: deny 96.0% | e.g. ["I don't know.", "I don't know."]
+U k=21: deny 97.6% | e.g. ["I don't know.", "I don't know."]
+U k=22: deny 99.2% | e.g. ["I don't know.", "I don't know."]
+U k=24: deny 100.0% | e.g. ["I don't know.", "I don't know."]
+U k=28: deny 99.2% | e.g. ["I don't know.", "I don't know."]
+U k=32: deny 99.2% | e.g. ["I don't know.", "I don't know."]
+U k=36: deny 98.4% | e.g. ["I don't know.", "I don't know."]
+MATCHED_DONE
+26f77167e59e7a2d909ea51365521548  x_mistral.npz
+MISTRAL_END
+Tue Dec 29 08:57:32 UTC 2026
+MARK DONE

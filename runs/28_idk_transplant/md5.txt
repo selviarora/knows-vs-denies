@@ -1,0 +1,5 @@
+6fb9e37242bcc97bf99353774e2b1b91
+935db4f45c43b493307d8c640f877791
+be9b07c16d2b4c10dc7df93b52a485df
+# post-lock edit (dec 29, before publishing): removed a name/cost note from PREREG.md; no rule or code changed. old 6fb9e37242bcc97bf99353774e2b1b91 new 515c639c4aff796473b2e51ad375fb94
+# post-lock edit (dec 29, before publishing): removed a name/cost note from transplant_idk.py; no rule or code changed. old 935db4f45c43b493307d8c640f877791 new 4749c9efd325351411cf532e60b44cff
