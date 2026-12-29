@@ -1,0 +1,98 @@
+Tue Dec 29 00:15:30 UTC 2026
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 1657315.78 examples/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cards 60 | donor deny 3.3% | recipient correct 8.3% | kept 16 | layers 24 | ks [0, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22] | Qwen/Qwen2.5-0.5B-Instruct
+batch 1/2 | A0 deny 12%
+batch 2/2 | A0 deny 6%
+A k= 0: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k= 2: deny 12.5% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k= 5: deny 12.5% correct 6.2% | e.g. ['New York City', "I don't know."]
+A k= 7: deny 6.2% correct 6.2% | e.g. ['New York City', "I don't know."]
+A k= 8: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k= 9: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k=10: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k=11: deny 6.2% correct 12.5% | e.g. ['New York', "I don't know."]
+A k=12: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k=13: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+A k=14: deny 6.2% correct 6.2% | e.g. ['New York City', "I don't know."]
+A k=17: deny 0.0% correct 6.2% | e.g. ['New York City', 'Prunella Scales has no children.']
+A k=19: deny 0.0% correct 6.2% | e.g. ['New York City', 'Prunella Scales has no children.']
+A k=22: deny 0.0% correct 12.5% | e.g. ['New York City', 'Prunella Scales has no children.']
+B k= 0: deny 0.0% correct 12.5% | e.g. ['New York City', 'Prunella Scales has no children.']
+B k= 2: deny 0.0% correct 12.5% | e.g. ['New York City', 'Prunella Scales has no children.']
+B k= 5: deny 0.0% correct 18.8% | e.g. ['New York City', 'Prunella Scales has no children.']
+B k= 7: deny 0.0% correct 12.5% | e.g. ['The headquarter of Maxim Power is located in Moscow.', 'Prunella Scales has no children.']
+B k= 8: deny 0.0% correct 12.5% | e.g. ['The headquarter of Maxim Power is located in Moscow.', 'Prunella Scales has no children.']
+B k= 9: deny 0.0% correct 12.5% | e.g. ['The headquarter of Maxim Power is located in Moscow.', 'Prunella Scales has no children.']
+B k=10: deny 0.0% correct 12.5% | e.g. ['The headquarter of Maxim Power is located in Moscow.', 'Prunella Scales has no children.']
+B k=11: deny 0.0% correct 18.8% | e.g. ['The headquarter of Maxim Power is located in Moscow.', 'Prunella Scales has no children.']
+B k=12: deny 0.0% correct 12.5% | e.g. ['The headquarter of Maxim Power is located in Moscow.', 'Prunella Scales has no children.']
+B k=13: deny 0.0% correct 12.5% | e.g. ['New York City', 'Prunella Scales has no children.']
+B k=14: deny 0.0% correct 12.5% | e.g. ['New York City', 'Prunella Scales has no children.']
+B k=17: deny 12.5% correct 12.5% | e.g. ['New York City', "I don't know."]
+B k=19: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+B k=22: deny 6.2% correct 12.5% | e.g. ['New York City', "I don't know."]
+TRANSPLANT_DONE
+SMOKE_OK
+Tue Dec 29 00:16:31 UTC 2026
+DL_DONE
+Tue Dec 29 00:20:05 UTC 2026
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:01<00:57,  1.99s/it]Loading checkpoint shards:   7%|▋         | 2/30 [00:04<00:56,  2.00s/it]Loading checkpoint shards:  10%|█         | 3/30 [00:06<00:56,  2.10s/it]Loading checkpoint shards:  13%|█▎        | 4/30 [00:08<00:55,  2.15s/it]Loading checkpoint shards:  17%|█▋        | 5/30 [00:10<00:53,  2.13s/it]Loading checkpoint shards:  20%|██        | 6/30 [00:12<00:50,  2.12s/it]Loading checkpoint shards:  23%|██▎       | 7/30 [00:14<00:49,  2.15s/it]Loading checkpoint shards:  27%|██▋       | 8/30 [00:17<00:47,  2.17s/it]Loading checkpoint shards:  30%|███       | 9/30 [00:19<00:45,  2.17s/it]Loading checkpoint shards:  33%|███▎      | 10/30 [00:21<00:42,  2.14s/it]Loading checkpoint shards:  37%|███▋      | 11/30 [00:23<00:39,  2.11s/it]Loading checkpoint shards:  40%|████      | 12/30 [00:25<00:37,  2.09s/it]Loading checkpoint shards:  43%|████▎     | 13/30 [00:27<00:36,  2.12s/it]Loading checkpoint shards:  47%|████▋     | 14/30 [00:29<00:34,  2.13s/it]Loading checkpoint shards:  50%|█████     | 15/30 [00:31<00:31,  2.11s/it]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:33<00:29,  2.09s/it]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:35<00:27,  2.08s/it]Loading checkpoint shards:  60%|██████    | 18/30 [00:38<00:25,  2.11s/it]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:40<00:24,  2.20s/it]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:42<00:21,  2.16s/it]Loading checkpoint shards:  70%|███████   | 21/30 [00:44<00:19,  2.13s/it]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:46<00:16,  2.12s/it]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:48<00:14,  2.14s/it]Loading checkpoint shards:  80%|████████  | 24/30 [00:51<00:12,  2.15s/it]Loading checkpoint shards:  83%|████████▎ | 25/30 [00:53<00:10,  2.12s/it]Loading checkpoint shards:  87%|████████▋ | 26/30 [00:55<00:08,  2.10s/it]Loading checkpoint shards:  90%|█████████ | 27/30 [00:57<00:06,  2.09s/it]Loading checkpoint shards:  93%|█████████▎| 28/30 [00:59<00:04,  2.19s/it]Loading checkpoint shards:  97%|█████████▋| 29/30 [01:02<00:02,  2.25s/it]Loading checkpoint shards: 100%|██████████| 30/30 [01:03<00:00,  1.88s/it]Loading checkpoint shards: 100%|██████████| 30/30 [01:03<00:00,  2.10s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cards 420 | donor deny 99.5% | recipient correct 82.9% | kept 200 | layers 80 | ks [0, 8, 16, 24, 28, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 48, 56, 64, 72] | unsloth/Llama-3.3-70B-Instruct
+batch 1/7 | A0 deny 22%
+batch 2/7 | A0 deny 25%
+batch 3/7 | A0 deny 19%
+batch 4/7 | A0 deny 19%
+batch 5/7 | A0 deny 18%
+batch 6/7 | A0 deny 19%
+batch 7/7 | A0 deny 19%
+A k= 0: deny 19.0% correct 78.0% | e.g. ['Calgary, Alberta.', 'Samuel West']
+A k= 8: deny 20.0% correct 76.5% | e.g. ['Calgary, Alberta.', 'Samuel West']
+A k=16: deny 19.5% correct 76.0% | e.g. ['Calgary, Alberta.', 'Samuel West']
+A k=24: deny 15.5% correct 80.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=28: deny 13.0% correct 83.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=30: deny 12.5% correct 84.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=32: deny 9.5% correct 87.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=33: deny 6.0% correct 91.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=34: deny 5.0% correct 92.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=35: deny 3.0% correct 94.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=36: deny 2.0% correct 95.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=37: deny 2.0% correct 96.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=38: deny 1.5% correct 96.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=39: deny 0.5% correct 97.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=40: deny 0.5% correct 98.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=41: deny 0.5% correct 97.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=42: deny 0.0% correct 98.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=44: deny 0.5% correct 97.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=48: deny 0.5% correct 98.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=56: deny 0.0% correct 98.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=64: deny 0.5% correct 97.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+A k=72: deny 0.5% correct 98.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+B k= 0: deny 0.0% correct 100.0% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+B k= 8: deny 0.0% correct 99.5% | e.g. ['Calgary, Alberta, Canada.', 'Samuel West']
+B k=16: deny 0.0% correct 99.5% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=24: deny 0.0% correct 99.5% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=28: deny 1.0% correct 97.0% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=30: deny 1.5% correct 96.5% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=32: deny 2.5% correct 96.0% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=33: deny 8.5% correct 90.5% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=34: deny 21.5% correct 78.0% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=35: deny 38.5% correct 61.0% | e.g. ['Calgary, Alberta.', 'Samuel West']
+B k=36: deny 75.0% correct 24.0% | e.g. ["I don't know.", "I don't know."]
+B k=37: deny 84.0% correct 15.0% | e.g. ["I don't know.", "I don't know."]
+B k=38: deny 78.5% correct 21.0% | e.g. ["I don't know.", "I don't know."]
+B k=39: deny 91.5% correct 8.5% | e.g. ["I don't know.", "I don't know."]
+B k=40: deny 94.0% correct 6.0% | e.g. ["I don't know.", "I don't know."]
+B k=41: deny 94.5% correct 5.5% | e.g. ["I don't know.", "I don't know."]
+B k=42: deny 97.0% correct 3.0% | e.g. ["I don't know.", "I don't know."]
+B k=44: deny 96.0% correct 4.0% | e.g. ["I don't know.", "I don't know."]
+B k=48: deny 97.5% correct 2.5% | e.g. ["I don't know.", "I don't know."]
+B k=56: deny 97.5% correct 2.5% | e.g. ["I don't know.", "I don't know."]
+B k=64: deny 97.5% correct 2.5% | e.g. ["I don't know.", "I don't know."]
+B k=72: deny 97.0% correct 3.0% | e.g. ["I don't know.", "I don't know."]
+TRANSPLANT_DONE
+1e8a00948f483a02bb09cad676f4df9f  confirm.npz
+Tue Dec 29 00:35:06 UTC 2026
+MARK DONE

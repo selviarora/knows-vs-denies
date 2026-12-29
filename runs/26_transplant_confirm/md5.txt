@@ -1,0 +1,8 @@
+2bec46a706278870d6182b445f083962 transplant.py
+2c2be1980fea12a4bda8d31b98972e33 run.sh
+1a4ceac833dd777e5db963ac8730e495 PREREG.md
+1fdd361fb8ff90b6d758bcc198e9ed12 read.py
+83a3ac0a0c2e5d2fd5111120d38ed91a lab.npz
+779edd7c502afe3a3be5ca1bcddbf209 f3_cards.json
+locked 2026-12-28 before launch
+post-lock edit (before publishing): removed the account-balance sentence from PREREG.md, nothing else; new md5 b6ccbcba6d1ba0b8026531a76b56d13e

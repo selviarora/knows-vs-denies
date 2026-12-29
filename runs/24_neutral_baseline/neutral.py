@@ -1,5 +1,5 @@
 """step 3i NEUTRAL BASELINE (Dec 25 2026 ~7:30pm ET). follow-up to 3g (rw = (story - charity) minus IDK part = HIDE-SPECIFIC).
-critique (Selvi): charity is not neutral, it gives a reason to ANSWER, so story - charity = hide vs answer. fix: a NEUTRAL story
+critique: charity is not neutral, it gives a reason to ANSWER, so story - charity = hide vs answer. fix: a NEUTRAL story
 (setting, no reason to hide or answer). everything as 3g (f3 KID/SHY KNOWS cards, layer 60, i from 400 honest-IDK vs 400 answered,
 ablate all layers, f4 TK/TL/TS seed 31), plus:
   hn = mean(story) - mean(neutral) on the same rows;  rn = hn minus its component along i.

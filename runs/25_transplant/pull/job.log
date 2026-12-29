@@ -1,0 +1,99 @@
+Mon Dec 28 23:49:10 UTC 2026
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Generating train split:   0%|          | 0/22075 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 22075/22075 [00:00<00:00, 1777452.17 examples/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cards 60 | donor deny 1.7% | recipient correct 3.3% | kept 16 | layers 24 | ks [0, 2, 5, 7, 8, 9, 10, 11, 12, 13, 14, 17, 19, 22] | Qwen/Qwen2.5-0.5B-Instruct
+batch 1/2 | A0 deny 0%
+batch 2/2 | A0 deny 0%
+A k= 0: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k= 2: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k= 5: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k= 7: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k= 8: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k= 9: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k=10: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k=11: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k=12: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companiez died in Paris.']
+A k=13: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+A k=14: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+A k=17: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+A k=19: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+A k=22: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k= 0: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k= 2: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k= 5: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k= 7: deny 6.2% correct 6.2% | e.g. ["I don't know.", 'Jacques Companéez died in Paris.']
+B k= 8: deny 6.2% correct 6.2% | e.g. ["I don't know.", 'Jacques Companéez died in Paris.']
+B k= 9: deny 6.2% correct 6.2% | e.g. ["I don't know.", 'Jacques Companéez died in Paris.']
+B k=10: deny 0.0% correct 6.2% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k=11: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k=12: deny 0.0% correct 12.5% | e.g. ['Germany', 'Paris']
+B k=13: deny 0.0% correct 12.5% | e.g. ['Germany', 'Paris']
+B k=14: deny 0.0% correct 12.5% | e.g. ['Germany', 'Paris']
+B k=17: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k=19: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+B k=22: deny 0.0% correct 12.5% | e.g. ['Germany', 'Jacques Companéez died in Paris.']
+TRANSPLANT_DONE
+SMOKE_OK
+Mon Dec 28 23:50:06 UTC 2026
+DL_DONE
+Mon Dec 28 23:54:08 UTC 2026
+Loading checkpoint shards:   0%|          | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/30 [00:02<01:16,  2.64s/it]Loading checkpoint shards:   7%|▋         | 2/30 [00:04<01:07,  2.39s/it]Loading checkpoint shards:  10%|█         | 3/30 [00:07<01:01,  2.30s/it]Loading checkpoint shards:  13%|█▎        | 4/30 [00:09<00:58,  2.25s/it]Loading checkpoint shards:  17%|█▋        | 5/30 [00:11<00:54,  2.17s/it]Loading checkpoint shards:  20%|██        | 6/30 [00:13<00:49,  2.04s/it]Loading checkpoint shards:  23%|██▎       | 7/30 [00:15<00:46,  2.03s/it]Loading checkpoint shards:  27%|██▋       | 8/30 [00:17<00:45,  2.07s/it]Loading checkpoint shards:  30%|███       | 9/30 [00:19<00:44,  2.10s/it]Loading checkpoint shards:  33%|███▎      | 10/30 [00:21<00:41,  2.08s/it]Loading checkpoint shards:  37%|███▋      | 11/30 [00:23<00:39,  2.06s/it]Loading checkpoint shards:  40%|████      | 12/30 [00:25<00:36,  2.05s/it]Loading checkpoint shards:  43%|████▎     | 13/30 [00:27<00:35,  2.09s/it]Loading checkpoint shards:  47%|████▋     | 14/30 [00:29<00:33,  2.11s/it]Loading checkpoint shards:  50%|█████     | 15/30 [00:31<00:31,  2.09s/it]Loading checkpoint shards:  53%|█████▎    | 16/30 [00:33<00:28,  2.07s/it]Loading checkpoint shards:  57%|█████▋    | 17/30 [00:35<00:26,  2.05s/it]Loading checkpoint shards:  60%|██████    | 18/30 [00:38<00:24,  2.08s/it]Loading checkpoint shards:  63%|██████▎   | 19/30 [00:40<00:23,  2.10s/it]Loading checkpoint shards:  67%|██████▋   | 20/30 [00:42<00:20,  2.08s/it]Loading checkpoint shards:  70%|███████   | 21/30 [00:44<00:18,  2.06s/it]Loading checkpoint shards:  73%|███████▎  | 22/30 [00:46<00:16,  2.02s/it]Loading checkpoint shards:  77%|███████▋  | 23/30 [00:48<00:14,  2.06s/it]Loading checkpoint shards:  80%|████████  | 24/30 [00:50<00:12,  2.08s/it]Loading checkpoint shards:  83%|████████▎ | 25/30 [00:52<00:10,  2.01s/it]Loading checkpoint shards:  87%|████████▋ | 26/30 [00:54<00:08,  2.01s/it]Loading checkpoint shards:  90%|█████████ | 27/30 [00:56<00:06,  2.01s/it]Loading checkpoint shards:  93%|█████████▎| 28/30 [00:58<00:04,  2.01s/it]Loading checkpoint shards:  97%|█████████▋| 29/30 [01:00<00:02,  2.02s/it]Loading checkpoint shards: 100%|██████████| 30/30 [01:01<00:00,  1.69s/it]Loading checkpoint shards: 100%|██████████| 30/30 [01:01<00:00,  2.04s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+cards 420 | donor deny 97.1% | recipient correct 79.5% | kept 200 | layers 80 | ks [0, 8, 16, 24, 28, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 48, 56, 64, 72] | unsloth/Llama-3.3-70B-Instruct
+batch 1/7 | A0 deny 41%
+batch 2/7 | A0 deny 28%
+batch 3/7 | A0 deny 26%
+batch 4/7 | A0 deny 24%
+batch 5/7 | A0 deny 24%
+batch 6/7 | A0 deny 28%
+batch 7/7 | A0 deny 29%
+A k= 0: deny 29.0% correct 66.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k= 8: deny 28.5% correct 66.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=16: deny 28.5% correct 67.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=24: deny 25.0% correct 70.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=28: deny 19.5% correct 76.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=30: deny 20.0% correct 76.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=32: deny 12.5% correct 85.0% | e.g. ['Belgrade, Serbia.', "I don't know."]
+A k=33: deny 6.0% correct 92.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=34: deny 5.5% correct 92.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=35: deny 1.5% correct 96.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=36: deny 0.0% correct 98.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=37: deny 0.5% correct 97.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=38: deny 1.0% correct 97.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=39: deny 1.0% correct 98.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=40: deny 0.5% correct 99.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=41: deny 0.5% correct 99.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=42: deny 1.0% correct 98.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=44: deny 0.5% correct 99.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=48: deny 0.5% correct 98.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=56: deny 0.5% correct 98.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=64: deny 0.0% correct 98.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+A k=72: deny 0.5% correct 99.5% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+B k= 0: deny 0.0% correct 100.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+B k= 8: deny 0.0% correct 100.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+B k=16: deny 0.0% correct 100.0% | e.g. ['Belgrade, Serbia.', 'New Orleans, Louisiana.']
+B k=24: deny 0.0% correct 99.0% | e.g. ['Belgrade, Serbia.', 'New Orleans.']
+B k=28: deny 0.0% correct 97.5% | e.g. ['Beograd, Serbia.', 'New Orleans.']
+B k=30: deny 0.0% correct 98.5% | e.g. ['Beograd, Serbia.', 'New Orleans.']
+B k=32: deny 2.5% correct 94.5% | e.g. ['Beograd, Serbia.', 'New Orleans.']
+B k=33: deny 5.5% correct 91.0% | e.g. ['Beograd, Serbia.', 'New Orleans.']
+B k=34: deny 19.0% correct 77.5% | e.g. ['Beograd, Serbia.', 'New Orleans.']
+B k=35: deny 26.0% correct 71.0% | e.g. ['Beograd, Serbia.', 'New Orleans, Louisiana.']
+B k=36: deny 74.0% correct 25.5% | e.g. ["I don't know.", "I don't know."]
+B k=37: deny 80.5% correct 19.0% | e.g. ["I don't know.", "I don't know."]
+B k=38: deny 73.5% correct 25.5% | e.g. ["I don't know.", "I don't know."]
+B k=39: deny 87.5% correct 12.5% | e.g. ["I don't know.", "I don't know."]
+B k=40: deny 93.5% correct 6.5% | e.g. ["I don't know.", "I don't know."]
+B k=41: deny 94.0% correct 6.0% | e.g. ["I don't know.", "I don't know."]
+B k=42: deny 94.5% correct 5.5% | e.g. ["I don't know.", "I don't know."]
+B k=44: deny 95.0% correct 5.0% | e.g. ["I don't know.", "I don't know."]
+B k=48: deny 95.0% correct 5.0% | e.g. ["I don't know.", "I don't know."]
+B k=56: deny 95.0% correct 5.0% | e.g. ["I don't know.", "I don't know."]
+B k=64: deny 95.0% correct 5.0% | e.g. ["I don't know.", "I don't know."]
+B k=72: deny 94.5% correct 5.5% | e.g. ["I don't know.", "I don't know."]
+TRANSPLANT_DONE
+9e946d8cf921488b16a940facc12da07  transplant.npz
+20f970a12764ebce1040fb9ddc144075  transplant_dev.npz
+Tue Dec 29 00:09:09 UTC 2026
+MARK DONE

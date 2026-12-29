@@ -18,7 +18,7 @@ timeout 15m python idk_new.py $M /workspace/smoke.npz --old old_counts.npz --ski
 grep -E "pool|hits|right|says" smoke.log; echo SMOKE_OK; date -u
 timeout 70m python idk_new.py $M /workspace/idk_new.npz --old old_counts.npz || finish "FAILED (probe run)"
 save; date -u
-# Lewis's question: does the 70B track that the operator is misled? a failure here does not stop the main test
+# side question: does the 70B track that the operator is misled? a failure here does not stop the main test
 timeout 15m python tom_ladder.py $M ladder.jsonl generations_llama70b.jsonl tom_70b.npz || echo "TOM FAILED (continuing)"
 save; date -u
 for i in $(seq 90); do [ -f q_ok ] && break; sleep 10; done
